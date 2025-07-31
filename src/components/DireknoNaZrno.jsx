@@ -18,7 +18,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-export default observer(function DireknoNaZrno() {
+function DireknoNaZrno() {
   const {
     promjeniJezik,
     trenutniJezik,
@@ -66,4 +66,6 @@ export default observer(function DireknoNaZrno() {
       </Toolbar>
     </div>
   );
-});
+}
+
+export default observer(DireknoNaZrno);

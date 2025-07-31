@@ -11,7 +11,7 @@ const useStyles = makeStyles((theme) => ({
     justifyContent: 'space-between',
     marginTop: '0.5rem',
     margin: ' auto',
-    fontSize: '1.4rem',
+    fontSize: '1.6rem',
     textAlign: 'center',
     padding: '0',
     height: '80vh',

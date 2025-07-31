@@ -8,7 +8,7 @@ const useStyles = makeStyles((theme) => ({
   opisMolitve: {
     justifyContent: 'space-between',
     textAlign: 'center',
-    fontSize: '1.2rem',
+    fontSize: '1.3rem',
   },
   [theme.breakpoints.up('sm')]: {
     border: '1px solid #ece7e7',

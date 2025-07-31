@@ -8,7 +8,7 @@ const useStyles = makeStyles((theme) => ({
     justifyContent: 'space-between',
     marginTop: '0.5rem',
     textAlign: 'center',
-    fontSize: '1.1rem',
+    fontSize: '1.3rem',
     color: '#093145',
     [theme.breakpoints.up('sm')]: {
       backgroundColor: '#e9e9e9',

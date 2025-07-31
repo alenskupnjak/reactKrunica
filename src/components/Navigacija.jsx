@@ -11,7 +11,7 @@ const useStyles = makeStyles((theme) => ({
   zaglavlje: {
     display: 'flex',
     justifyContent: 'space-between',
-    fontSize: '1rem',
+    fontSize: '1.2rem',
     color: '#3C6478',
     marginBottom: '0',
   },

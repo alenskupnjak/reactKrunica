@@ -102,7 +102,7 @@ export const english = {
   naslov58: '8. bead',
   naslov59: '9. bead',
   naslov60: '10. bead',
-  naslov61: 'The end of the rosary',
+  naslov61: 'The end of the Rosary',
   prvaDeseticaZalosna: 'Jesus, who was sweating blood for us!',
   prvaDeseticaSlavna: 'Jesus, who rose from the dead!',
   prvaDeseticaRadosna:

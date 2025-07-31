@@ -10,6 +10,7 @@ import Krunica from './components/Krunica';
 import Menu from './components/Menu';
 import Navigacija from './components/Navigacija';
 import Povratak from './components/Povratak';
+import DireknoNaZrno from './components/DireknoNaZrno';
 import { storeKrunica } from './store/KrunicaStore';
 
 const useStyles = makeStyles((theme) => ({
@@ -26,7 +27,7 @@ const useStyles = makeStyles((theme) => ({
     },
   },
   zaglavlje: {
-    fontSize: '1rem',
+    fontSize: '1.2rem',
     marginTop: '2rem',
   },
 }));
@@ -41,11 +42,18 @@ function App() {
         <Krunica />
         <Povratak />
         <Navigacija />
-        {zrno !== -1 && zrno !== 0 && (
-          <div className={classes.zaglavlje}>
-            <span>{prijevodOtajstvatext} †</span>
-          </div>
-        )}
+        {zrno !== -1 &&
+          zrno !== 0 &&
+          zrno !== 16 &&
+          zrno !== 27 &&
+          zrno !== 38 &&
+          zrno !== 49 &&
+          zrno !== 60 && (
+            <div className={classes.zaglavlje}>
+              <span>{prijevodOtajstvatext} †</span>
+            </div>
+          )}
+        {/* <DireknoNaZrno></DireknoNaZrno> */}
       </Grid>
     </Fragment>
   );

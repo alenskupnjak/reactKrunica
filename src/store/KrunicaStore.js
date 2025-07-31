@@ -104,7 +104,6 @@ class KrunicaStore {
         break;
       default:
     }
-
     this.promjeniListuJezika();
     this.prijevodOtajstva();
   };
@@ -206,9 +205,7 @@ class KrunicaStore {
   // promjena jezika
   promjeniJezik = (e) => {
     this.trenutniJezik = e.target.value;
-
     this.prijevodOtajstva();
-
     if (this.aktivniDan === 'pon' || this.aktivniDan === 'sub') {
       this.aktivnoOtajstvo = 'otajstvoRadosna';
     }

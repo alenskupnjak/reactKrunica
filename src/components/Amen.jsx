@@ -6,7 +6,7 @@ import { observer } from 'mobx-react';
 const useStyles = makeStyles((theme) => ({
   amen: {
     margin: '0',
-    fontSize: '1.2rem',
+    fontSize: '1.4rem',
     textAlign: 'center',
     padding: '0',
     [theme.breakpoints.up('sm')]: {

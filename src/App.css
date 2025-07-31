@@ -12,36 +12,10 @@ body {
 }
 
 .text-srednji {
-  font-size: 1rem;
-  padding: 0.2rem;
-  /* z-index: 15; */
+  font-size: 1.4rem;
+  padding: 0.6rem;
   color: #263238 !important;
 }
-
-/* a:visited {
-  text-decoration: none;
-  color: #c2280c;
-  opacity: 1;
-  background-color: #1b921b;
-}
-
-a:link {
-  text-decoration: none;
-  color: #c2280c;
-  opacity: 0.5;
-}
-
-a:hover {
-  color: green;
-  text-decoration: none;
-  opacity: 1;
-  transition: all 0.3s;
-}
-
-a:active {
-  text-decoration: none;
-  color: #c2280c;
-} */
 
 /* Mobile - aktivira se na sve manje od 768 px*/
 @media only screen and (max-width: 768px) {

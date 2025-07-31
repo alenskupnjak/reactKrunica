@@ -11,7 +11,7 @@ const useStyles = makeStyles((theme) => ({
   opisMolitve: {
     justifyContent: 'space-between',
     margin: ' auto',
-    fontSize: '1.2rem',
+    fontSize: '1.4rem',
     textAlign: 'center',
     lineHeight: '1.2',
     [theme.breakpoints.up('sm')]: {
@@ -23,7 +23,7 @@ const useStyles = makeStyles((theme) => ({
     // justifyContent: 'space-between',
     marginTop: '0.5rem',
     margin: ' auto',
-    fontSize: '1.2rem',
+    fontSize: '1.4rem',
     // textAlign: 'center',
     color: '#1b921b;',
     [theme.breakpoints.up('sm')]: {

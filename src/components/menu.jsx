@@ -56,25 +56,30 @@ export default observer(function Menu() {
           onChange={(e) => promjeniJezik(e)}
         >
           {getlistaJezika.map((option) => (
-            <MenuItem key={option.value} value={option.value}>
+            <MenuItem
+              key={option.value}
+              value={option.value}
+              style={{ fontSize: 18 }}
+            >
               {option.label}
             </MenuItem>
           ))}
         </TextField>
-
         <TextField
           fullWidth
           select
           size="small"
           inputProps={{ MenuProps: { disableScrollLock: true } }}
-          id="danTjedany"
+          id="danTjedan"
           value={aktivniDan}
-          onChange={(e) => {
-            promjeniDanUTjednu(e);
-          }}
+          onChange={(e) => promjeniDanUTjednu(e)}
         >
           {getnazivdanTjedan.map((dan) => (
-            <MenuItem key={dan.value} value={dan.value}>
+            <MenuItem
+              key={dan.value}
+              value={dan.value}
+              style={{ fontSize: 18 }}
+            >
               {dan.label}
             </MenuItem>
           ))}

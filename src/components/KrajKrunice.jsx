@@ -9,7 +9,7 @@ const useStyles = makeStyles((theme) => ({
     justifyContent: 'space-between',
     marginTop: '0.5rem',
     margin: ' auto',
-    fontSize: '1.3rem',
+    fontSize: '1.4rem',
     textAlign: 'center',
     [theme.breakpoints.up('sm')]: {
       color: '#093145',
@@ -27,9 +27,7 @@ function KrajKrunice() {
       <div className={classes.opisMolitve}>
         <div className="slomiLiniju">{aktivnaZemlja.zdravoKraljice}</div>
         <div>{aktivnaZemlja.uImeOcaSina}</div>
-        <div>
-          <Amen />
-        </div>
+        <Amen />
       </div>
     </React.Fragment>
   );
