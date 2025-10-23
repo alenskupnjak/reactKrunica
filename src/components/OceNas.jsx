@@ -6,7 +6,6 @@ import Amen from './Amen';
 
 const useStyles = makeStyles((theme) => ({
   opisMolitve: {
-    // backgroundColor: '#f7f7f7',
     justifyContent: 'space-between',
     marginTop: '0.5rem',
     textAlign: 'center',
@@ -33,9 +32,7 @@ function OceNas() {
       <div className={classes.opisMolitve}>
         <strong>{oceNas}</strong>
         {oceNasText}
-        <div>
-          <Amen />
-        </div>
+        <Amen />
       </div>
     </Fragment>
   );

@@ -73,6 +73,7 @@ import ZrnoDeset from './ZrnoDeset';
 import KrajKrunice from './KrajKrunice';
 import SlikaGospeNaslovna from './SlikaGospeNaslovna';
 import ZrnoText from './ZrnoText';
+import OmojIsuse from './OmojIsuse';
 
 const useStyles = makeStyles((theme) => ({
   zaglavlje: {
@@ -160,6 +161,7 @@ function Krunica() {
         {zrno === 3 && <Zrno />}
         {zrno === 4 && <Zrno />}
         {zrno === 5 && <SlavaOcu />}
+        {zrno === 5 && <OmojIsuse />}
         {zrno === 6 && <OceNas />}
         {zrno === 7 && <Zrno />}
         {zrno === 8 && <Zrno />}

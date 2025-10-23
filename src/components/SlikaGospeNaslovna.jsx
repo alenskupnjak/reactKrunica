@@ -1,6 +1,5 @@
 import { observer } from 'mobx-react';
 import { storeKrunica } from '../store/KrunicaStore';
-import { Divider } from '@mui/material';
 
 function SlikaGospeNaslovna() {
   const { aktivnaZemlja } = storeKrunica;
@@ -37,34 +36,28 @@ function SlikaGospeNaslovna() {
             <div className="text-srednji">
               {daniTjedan[0].label}- {otajstvoRadosna}
             </div>
-            <Divider></Divider>
             <div className="text-srednji">
               {daniTjedan[1].label}- {otajstvoZalosno}
             </div>
-            <Divider></Divider>
             <div className="text-srednji">
               {daniTjedan[2].label}- {otajstvoSlavno}
             </div>
-            <Divider></Divider>
             <div className="text-srednji">
               {daniTjedan[3].label}- {otajstvoSvjetla}
             </div>
-            <Divider></Divider>
             <div className="text-srednji">
               {daniTjedan[4].label}- {otajstvoZalosno}
             </div>
-            <Divider></Divider>
             <div className="text-srednji">
               {daniTjedan[5].label}- {otajstvoRadosna}
             </div>
-            <Divider></Divider>
             <div className="text-srednji">
               {daniTjedan[6].label}- {otajstvoSlavno}
             </div>
-            <Divider></Divider>
           </div>
-          <div className="autor">alenskupnjak@yahoo.com</div>
-          <div>v1.6</div>
+          <div className="autor">
+            alenskupnjak@yahoo.com https://github.com/alenskupnjak/reactKrunica
+          </div>
         </div>
       </div>
     </div>

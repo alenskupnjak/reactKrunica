@@ -1,4 +1,4 @@
-import { Fragment } from 'react';
+import React from 'react';
 import { makeStyles } from '@mui/styles';
 import { storeKrunica } from '../store/KrunicaStore';
 import { observer } from 'mobx-react';
@@ -44,8 +44,8 @@ function ApostolskoVjerovanje() {
   } = aktivnaZemlja;
 
   return (
-    <Fragment>
-      <div id="apostolsko" className={classes.opisMolitve}>
+    <React.Fragment>
+      <div className={classes.opisMolitve}>
         <div>
           <strong>{uImeOcaSina}</strong>
         </div>
@@ -61,7 +61,7 @@ function ApostolskoVjerovanje() {
           <Amen />
         </div>
       </div>
-    </Fragment>
+    </React.Fragment>
   );
 }
 

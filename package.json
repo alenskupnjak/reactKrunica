@@ -1,6 +1,6 @@
 {
   "name": "reactkrunica",
-  "version": "1.6",
+  "version": "1.7",
   "private": true,
   "homepage": ".",
   "dependencies": {
@@ -23,7 +23,7 @@
     "web-vitals": "^2.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "set PORT=5017 && react-scripts start",
     "build": "react-scripts build",
     "postbuild": "mv build tempRosary",
     "test": "react-scripts test",

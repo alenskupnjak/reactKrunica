@@ -6,12 +6,13 @@ import ZdravoMarijaPocetak from './ZdravoMarijaPocetak';
 import ZdravoMarijaKraj from './ZdravoMarijaKraj';
 import SlavaOcu from './SlavaOcu';
 import Amen from './Amen';
+import OmojIsuse from './OmojIsuse';
 
 const useStyles = makeStyles((theme) => ({
   opisMolitve: {
     justifyContent: 'space-between',
-    margin: ' auto',
-    fontSize: '1.4rem',
+    // margin: ' auto',
+    fontSize: '1.6rem',
     textAlign: 'center',
     lineHeight: '1.2',
     [theme.breakpoints.up('sm')]: {
@@ -33,7 +34,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-function Zrno() {
+function ZrnoDeset() {
   const classes = useStyles();
   const { aktivnaZemlja, zrno, aktivnoOtajstvo } = storeKrunica;
 
@@ -54,7 +55,6 @@ function Zrno() {
           {aktivnoOtajstvo === 'otajstvoSvjetla' &&
             zrno === 16 &&
             aktivnaZemlja.prvaDeseticaSvjetla}
-
           {aktivnoOtajstvo === 'otajstvoZalosno' &&
             zrno === 27 &&
             aktivnaZemlja.drugaDeseticaZalosna}
@@ -67,7 +67,6 @@ function Zrno() {
           {aktivnoOtajstvo === 'otajstvoSvjetla' &&
             zrno === 27 &&
             aktivnaZemlja.drugaDeseticaSvjetla}
-
           {aktivnoOtajstvo === 'otajstvoZalosno' &&
             zrno === 38 &&
             aktivnaZemlja.trecaDeseticaZalosna}
@@ -80,7 +79,6 @@ function Zrno() {
           {aktivnoOtajstvo === 'otajstvoSvjetla' &&
             zrno === 38 &&
             aktivnaZemlja.trecaDeseticaSvjetla}
-
           {aktivnoOtajstvo === 'otajstvoZalosno' &&
             zrno === 49 &&
             aktivnaZemlja.cetvrtaDeseticaZalosna}
@@ -93,7 +91,6 @@ function Zrno() {
           {aktivnoOtajstvo === 'otajstvoSvjetla' &&
             zrno === 49 &&
             aktivnaZemlja.cetvrtaDeseticaSvjetla}
-
           {aktivnoOtajstvo === 'otajstvoZalosno' &&
             zrno === 60 &&
             aktivnaZemlja.petaDeseticaZalosna}
@@ -107,17 +104,13 @@ function Zrno() {
             zrno === 60 &&
             aktivnaZemlja.petaDeseticaSvjetla}
         </div>
-        <div>
-          <ZdravoMarijaKraj />
-          <Amen />
-        </div>
-        <div>
-          <SlavaOcu />
-        </div>
-        <div className={classes.opisMolitve}>{aktivnaZemlja.oMojIsuse}</div>
+        <ZdravoMarijaKraj />
+        <Amen />
+        <SlavaOcu />
+        <OmojIsuse />
       </div>
     </Fragment>
   );
 }
 
-export default observer(Zrno);
+export default observer(ZrnoDeset);

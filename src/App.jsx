@@ -10,7 +10,6 @@ import Krunica from './components/Krunica';
 import Menu from './components/Menu';
 import Navigacija from './components/Navigacija';
 import Povratak from './components/Povratak';
-import DireknoNaZrno from './components/DireknoNaZrno';
 import { storeKrunica } from './store/KrunicaStore';
 
 const useStyles = makeStyles((theme) => ({
