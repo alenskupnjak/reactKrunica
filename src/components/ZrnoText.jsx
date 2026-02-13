@@ -22,14 +22,15 @@ const useStyles = makeStyles((theme) => ({
 
 function ZrnoText() {
   const classes = useStyles();
-  const { aktivnaZemlja, zrno, prijevodOtajstvatext } = storeKrunica;
+  const { aktivnaZemlja, zrno, prijevodOtajstvatext, trenutnaKrunica } =
+    storeKrunica;
 
   return (
     <React.Fragment>
       <div className={classes.opisMolitve}>
         {zrno !== -1 ? (
           zrno === 0 ? (
-            <span>{prijevodOtajstvatext} †</span>
+            trenutnaKrunica === 'gospa' && <span>{prijevodOtajstvatext} †</span>
           ) : (
             <div>{aktivnaZemlja[`naslov${zrno}`]}</div>
           )

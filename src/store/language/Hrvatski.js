@@ -3,6 +3,34 @@ export const hrvatski = {
   jezik: 'Hrvatski',
   naslovna01: 'Hvaljen Isus i Marija!',
   naslovna02: 'Gospina krunica',
+  krunice: [
+    {
+      value: 'gospa',
+      label: 'Gospina Krunica',
+      vjera: 'Isus, koji neka nam umnoži vjeru.',
+      ufanje: 'Isus, koji neka nam učvrsti ufanje.',
+      ljubav: 'Isus, koji neka nam usavrši ljubav.',
+    },
+    {
+      value: 'rita',
+      label: 'Krunica svete Rite',
+      vjera: 'Isus, koji neka nam po zagovoru svete Rite umnoži vjeru!',
+      ufanje: 'Isus, koji neka nam po zagovoru svete Rite učvrsti ufanje!',
+      ljubav: 'Isus, koji neka nam po zagovoru svete Rite usavrši ljubav!',
+      gospodinePohitPomognes: 'Gospodine, pohiti da mi pomogneš.',
+      bozePriteciUpomoc: 'Bože, priteci mi u pomoć.',
+      otajstvo1:
+        'Sveta Rito, Ti sad u nebu uživaš najveća dobra, ljubiteljica si patnje i trpljenja. Zbog našeg Gospodina Isusa Krista molim Te pomozi i meni da i ja po Tvojem zagovoru mogu sve svoje patnje i trpljenje podnijeti s ljubavlju za našega Gospodina Isusa Krista.',
+      otajstvo2:
+        'Sveta Rito, Ti si slijedila zapovjedi Isusa Krista i oprostila ubojici, a sinove poticala na oproštenje, molim Te, premila zagovornice i pomoćnice, pomozi i meni da i ja mogu oprostiti i srcem i dušom.',
+      otajstvo3:
+        'Sveta Rito, Ti si ostala udovica i prihvatila sveti samostan u kojem je slatki zakon posvećenja, pomozi i meni , mila svetice, da i ja svakim danom sve više i više duhom rastem i živim na slavu Isusovu.',
+      otajstvo4:
+        'Sveta Rito, Ti si u svom utočištu tijelo stezala lancima, postom i patnjom za ljubav Gospodina Isusa Krista, molim te pomozi i meni da i ja mogu činiti pokoru, obuzdati svoje strasti, živjeti i svjedočiti ljubav Isusovu.',
+      otajstvo5:
+        'Sveta Rito, onaj krvavi trn koji je probo tvoje čelo za Tebe je nebeski izvor koji ublažava tvoju bol i nagrada za strpljivost koju si toliko puta pokazala u svojim životnim situacijama u naglosti i srditosti svoga muža, pomozi i meni da i ja imam potrebnu strpljivost za svoga života.',
+    },
+  ],
   daniTjedan: [
     { value: 'pon', label: 'Ponedeljak' },
     { value: 'uto', label: 'Utorak' },
@@ -37,16 +65,13 @@ export const hrvatski = {
   apostolskoVjerovanje: 'Apostolsko Vjerovanje',
   apostolskoVjerovanjeText:
     'Vjerujem u Boga, Oca svemogućega, Stvoritelja neba i zemlje. I u Isusa Krista, Sina njegova jedinoga, Gospodina našega, koji je začet po Duhu Svetom, rođen od Marije Djevice, mučen pod Poncijem Pilatom, raspet, umro i pokopan; sašao nad pakao; treći dan uskrsnuo od mrtvih; uzašao na nebesa, sjedi o desnu Boga Oca svemogućega; odonud će doći suditi žive i mrtve. Vjerujem u Duha Svetoga, svetu Crkvu katoličku, općinstvo svetih, oproštenje grijeha, uskrsnuće tijela, i život vječni.',
-  vjera: 'Isus, koji neka nam umnoži vjeru!',
-  ufanje: 'Isus, koji neka nam učvrsti ufanje!',
-  ljubav: 'Isus, koji neka nam usavrši ljubav!',
   naslov0: 'Gospina krunica †',
   naslov1: '1. zrnce',
   naslov2: '2. zrnce',
   naslov3: '3. zrnce',
   naslov4: '4. zrnce',
   naslov5: '5. zrnce',
-  naslov6: 'Medaljica Krunice',
+  naslov6: 'Prvo otajstvo',
   naslov7: '1. zrnce - Prva desetica',
   naslov8: '2. zrnce - Prva desetica',
   naslov9: '3. zrnce  - Prva desetica',
@@ -57,7 +82,7 @@ export const hrvatski = {
   naslov14: '8. zrnce - Prva desetica',
   naslov15: '9. zrnce - Prva desetica',
   naslov16: '10. zrnce - Prva desetica',
-  naslov17: 'Druga desetica',
+  naslov17: 'Drugo otajstvo',
   naslov18: '1. zrnce - Druga desetica',
   naslov19: '2. zrnce - Druga desetica',
   naslov20: '3. zrnce - Druga desetica',
@@ -68,7 +93,7 @@ export const hrvatski = {
   naslov25: '8. zrnce - Druga desetica',
   naslov26: '9. zrnce - Druga desetica',
   naslov27: '10. zrnce - Druga desetica',
-  naslov28: 'Treća desetica',
+  naslov28: 'Treće otajstvo',
   naslov29: '1. zrnce - Treća desetica',
   naslov30: '2. zrnce - Treća desetica',
   naslov31: '3. zrnce - Treća desetica',
@@ -79,7 +104,7 @@ export const hrvatski = {
   naslov36: '8. zrnce - Treća desetica',
   naslov37: '9. zrnce - Treća desetica',
   naslov38: '10. zrnce - Treća desetica',
-  naslov39: 'Četvrta desetica',
+  naslov39: 'Četvrto otajstvo',
   naslov40: '1. zrnce - Četvrta desetica',
   naslov41: '2. zrnce - Četvrta desetica',
   naslov42: '3. zrnce - Četvrta desetica',
@@ -90,7 +115,7 @@ export const hrvatski = {
   naslov47: '8. zrnce - Četvrta desetica',
   naslov48: '9. zrnce - Četvrta desetica',
   naslov49: '10. zrnce - Četvrta desetica',
-  naslov50: 'Peta desetica',
+  naslov50: 'Peto otajstvo',
   naslov51: '1. zrnce - Peta desetica',
   naslov52: '2. zrnce - Peta desetica',
   naslov53: '3. zrnce - Peta desetica',
@@ -102,6 +127,16 @@ export const hrvatski = {
   naslov59: '9. zrnce - Peta desetica',
   naslov60: '10. zrnce - Peta desetica',
   naslov61: 'Završetak krunice',
+  prvaDeseticaRita:
+    'Isus, koji neka nam po zagovoru sv. Rite da strpljivost u teškim trenucima života.',
+  drugaDeseticaRita:
+    'Isus, koji neka nam po zagovoru svete Rite da snagu da opraštamo i ljubimo svoje neprijatelje.',
+  trecaDeseticaRita:
+    'Isus, koji neka nam po zagovoru svete Rite da potrebnu čistoću duše i tijela.',
+  cetvrtaDeseticaRita:
+    'Isus, koji neka nas po zagovoru svete Rite oslobodi od svakoga zla duše i tijela.',
+  petaDeseticaRita:
+    'Isus,  koji neka nas po zagovoru svete Rite oslobodi od svake naglosti i srditosti.',
   prvaDeseticaZalosna: 'Isus, koji se za nas krvlju znojio!',
   prvaDeseticaSlavna: 'Isus, koji je od mrtvih uskrsnuo!',
   prvaDeseticaRadosna: 'Isus, koga si Djevice, po Duhu Svetom začela!',

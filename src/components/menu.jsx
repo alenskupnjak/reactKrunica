@@ -32,22 +32,58 @@ export default observer(function Menu() {
   const {
     promjeniJezik,
     trenutniJezik,
+    trenutnaKrunica,
+    promjeniKrunicu,
     getlistaJezika,
+    getlistaKrunica,
     getnazivdanTjedan,
     promjeniDanUTjednu,
     aktivniDan,
-    aktivnaZemlja: { naslovna02 },
+    aktivnaZemlja: { naslovna02, krunice },
   } = storeKrunica;
   const classes = useStyles();
 
   // Tab vrijednost u Browseru
   document.title = naslovna02;
+  // console.log('003', getlistaKrunica);
 
   return (
     <div className={classes.menu}>
-      <Toolbar variant="dense" style={{ width: '90%', margin: 'auto' }}>
+      <Toolbar variant="dense" style={{ margin: 'auto' }}>
         <TextField
+          sx={{
+            '& .MuiSelect-select': {
+              fontSize: 14,
+            },
+          }}
           fullWidth
+          select
+          size="small"
+          inputProps={{ MenuProps: { disableScrollLock: true } }}
+          id="krunica"
+          value={trenutnaKrunica}
+          onChange={(e) => promjeniKrunicu(e)}
+        >
+          {getlistaKrunica.map((option) => {
+            return (
+              <MenuItem
+                key={option.value}
+                value={option.value}
+                sx={{ fontSize: 16 }}
+              >
+                {option.label}
+              </MenuItem>
+            );
+          })}
+        </TextField>
+        <TextField
+          // fullWidth
+          sx={{
+            width: 200,
+            '& .MuiSelect-select': {
+              fontSize: 14,
+            },
+          }}
           select
           size="small"
           inputProps={{ MenuProps: { disableScrollLock: true } }}
@@ -59,14 +95,21 @@ export default observer(function Menu() {
             <MenuItem
               key={option.value}
               value={option.value}
-              style={{ fontSize: 18 }}
+              style={{ fontSize: 16 }}
             >
               {option.label}
             </MenuItem>
           ))}
         </TextField>
         <TextField
-          fullWidth
+          disabled={trenutnaKrunica === 'rita'}
+          // fullWidth
+          sx={{
+            width: 200,
+            '& .MuiSelect-select': {
+              fontSize: 14,
+            },
+          }}
           select
           size="small"
           inputProps={{ MenuProps: { disableScrollLock: true } }}
@@ -78,7 +121,7 @@ export default observer(function Menu() {
             <MenuItem
               key={dan.value}
               value={dan.value}
-              style={{ fontSize: 18 }}
+              style={{ fontSize: 16 }}
             >
               {dan.label}
             </MenuItem>

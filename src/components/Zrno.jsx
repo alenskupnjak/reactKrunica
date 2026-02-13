@@ -31,6 +31,13 @@ const useStyles = makeStyles((theme) => ({
       color: 'green',
     },
   },
+  roza: {
+    color: '#924b1b',
+    animation: `$pomakDesno 1000ms ${theme.transitions.easing.easeInOut}`,
+    '&:hover': {
+      color: 'green',
+    },
+  },
   '@keyframes pomakDesno': {
     '0%': {
       opacity: 0,
@@ -45,99 +52,152 @@ const useStyles = makeStyles((theme) => ({
 
 function Zrno() {
   const classes = useStyles();
-  const { aktivnaZemlja, aktivnoOtajstvo, zrno } = storeKrunica;
+  const { aktivnaZemlja, aktivnoOtajstvo, zrno, trenutnaKrunica } =
+    storeKrunica;
+
+  const { krunice } = aktivnaZemlja;
+
+  //  {krunice.find((k) => k.value === trenutnaKrunica)?.label}
 
   return (
     <React.Fragment>
       <div className={classes.opisMolitve}>
         <ZdravoMarijaPocetak />
         <div>
-          <div className={classes.zeleno} title={zrno}>
-            {zrno === 2 && aktivnaZemlja.vjera}
-            {zrno === 3 && aktivnaZemlja.ufanje}
-            {zrno === 4 && aktivnaZemlja.ljubav}
+          <div
+            className={
+              trenutnaKrunica === 'gospa' ? classes.zeleno : classes.roza
+            }
+            title={zrno}
+          >
+            {zrno === 2 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
+            {zrno === 3 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.ufanje}
+            {zrno === 4 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.ljubav}
             {/* Prva desetica */}
+            {trenutnaKrunica === 'rita' &&
+              zrno > 6 &&
+              zrno < 16 &&
+              aktivnaZemlja.prvaDeseticaRita}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 6 &&
               zrno < 16 &&
               aktivnaZemlja.prvaDeseticaZalosna}
             {aktivnoOtajstvo === 'otajstvoSlavno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 6 &&
               zrno < 16 &&
               aktivnaZemlja.prvaDeseticaSlavna}
             {aktivnoOtajstvo === 'otajstvoRadosna' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 6 &&
               zrno < 16 &&
               aktivnaZemlja.prvaDeseticaRadosna}
             {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 6 &&
               zrno < 16 &&
               aktivnaZemlja.prvaDeseticaSvjetla}
             {/* Druga desetica */}
+            {trenutnaKrunica === 'rita' &&
+              zrno > 17 &&
+              zrno < 27 &&
+              aktivnaZemlja.drugaDeseticaRita}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 17 &&
               zrno < 27 &&
               aktivnaZemlja.drugaDeseticaZalosna}
             {aktivnoOtajstvo === 'otajstvoSlavno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 17 &&
               zrno < 27 &&
               aktivnaZemlja.drugaDeseticaSlavna}
             {aktivnoOtajstvo === 'otajstvoRadosna' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 17 &&
               zrno < 27 &&
               aktivnaZemlja.drugaDeseticaRadosna}
             {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 17 &&
               zrno < 27 &&
               aktivnaZemlja.drugaDeseticaSvjetla}
             {/* Treca desetica */}
+            {trenutnaKrunica === 'rita' &&
+              zrno > 28 &&
+              zrno < 38 &&
+              aktivnaZemlja.trecaDeseticaRita}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 28 &&
               zrno < 38 &&
               aktivnaZemlja.trecaDeseticaZalosna}
             {aktivnoOtajstvo === 'otajstvoSlavno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 28 &&
               zrno < 38 &&
               aktivnaZemlja.trecaDeseticaSlavna}
             {aktivnoOtajstvo === 'otajstvoRadosna' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 28 &&
               zrno < 38 &&
               aktivnaZemlja.trecaDeseticaRadosna}
             {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 28 &&
               zrno < 38 &&
               aktivnaZemlja.trecaDeseticaSvjetla}
             {/* Četvrta desetica */}
+            {trenutnaKrunica === 'rita' &&
+              zrno > 39 &&
+              zrno < 49 &&
+              aktivnaZemlja.cetvrtaDeseticaRita}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 39 &&
               zrno < 49 &&
               aktivnaZemlja.cetvrtaDeseticaZalosna}
             {aktivnoOtajstvo === 'otajstvoSlavno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 39 &&
               zrno < 49 &&
               aktivnaZemlja.cetvrtaDeseticaSlavna}
             {aktivnoOtajstvo === 'otajstvoRadosna' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 39 &&
               zrno < 49 &&
               aktivnaZemlja.cetvrtaDeseticaRadosna}
             {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 39 &&
               zrno < 49 &&
               aktivnaZemlja.cetvrtaDeseticaSvjetla}
             {/* Peta desetica */}
+            {trenutnaKrunica === 'rita' &&
+              zrno > 50 &&
+              zrno < 60 &&
+              aktivnaZemlja.petaDeseticaRita}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 50 &&
               zrno < 60 &&
               aktivnaZemlja.petaDeseticaZalosna}
             {aktivnoOtajstvo === 'otajstvoSlavno' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 50 &&
               zrno < 60 &&
               aktivnaZemlja.petaDeseticaSlavna}
             {aktivnoOtajstvo === 'otajstvoRadosna' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 50 &&
               zrno < 60 &&
               aktivnaZemlja.petaDeseticaRadosna}
             {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+              trenutnaKrunica === 'gospa' &&
               zrno > 50 &&
               zrno < 60 &&
               aktivnaZemlja.petaDeseticaSvjetla}

@@ -7,33 +7,40 @@ class KrunicaStore {
   constructor() {
     makeObservable(this, {
       trenutniJezik: observable,
+      trenutnaKrunica: observable,
       aktivniDan: observable,
       aktivnaZemlja: computed,
       aktivanTekstZrno: computed,
       getlistaJezika: computed,
+      getlistaKrunica: computed,
       nazivdanTjedan: observable,
       getnazivdanTjedan: computed,
       prijevodOtajstva: action,
       prijevodOtajstvatext: observable,
       zrno: observable,
       naprijed: action,
-      promjeniListuJezika: action,
+      postaviListuJezika: action,
       nazad: action,
       aktivnoOtajstvo: observable,
       listaJezika: observable,
+      listaKrunica: observable,
       promjeniJezik: action,
       promjeniNazivTjedna: action,
       promjeniAktivniDan: action,
+      promjeniAktivnuKrunicu: action,
+      promjeniListaKrunica: action,
       promjeniaktivnoOtajstvo: action,
     });
   }
 
   // inicijalne vrijednosti u app
-  trenutniJezik = 'English';
+  trenutniJezik = 'Hrvatski';
+  trenutnaKrunica = 'gospa';
   aktivnoOtajstvo = '';
   listaOtajstva = [];
   listaZrnaRadno = [];
   listaJezika = [];
+  listaKrunica = [];
   nazivdanTjedan = [];
   aktivniDan = '';
   prijevodOtajstvatext = null;
@@ -104,13 +111,19 @@ class KrunicaStore {
         break;
       default:
     }
-    this.promjeniListuJezika();
+    this.postaviListuJezika();
     this.prijevodOtajstva();
+    this.postaviListuKrunica();
   };
 
   // povlačimo listu jezika
   get getlistaJezika() {
     return this.listaJezika;
+  }
+
+  // povlačimo listu jezika
+  get getlistaKrunica() {
+    return this.listaKrunica;
   }
 
   // poziva dane u tjednu
@@ -150,13 +163,35 @@ class KrunicaStore {
     this.aktivniDan = data;
   };
 
+  // action promjeni listu krunica
+  promjeniAktivnuKrunicu = (data) => {
+    this.trenutnaKrunica = data;
+  };
+
+  // action promjeni listu krunica
+  promjeniListaKrunica = () => {
+    this.listaKrunica.replace([]);
+  };
+
   promjeniaktivnoOtajstvo = (otajstvo) => {
     this.aktivnoOtajstvo = otajstvo;
   };
 
-  promjeniListuJezika = () => {
+  postaviListuJezika = () => {
     this.listaJezika = getListaZemalja().map((data) => {
       return { label: data.jezik, value: data.jezik };
+    });
+  };
+
+  postaviListuKrunica = () => {
+    this.promjeniListaKrunica();
+    getListaZemalja().map((data) => {
+      if (data.jezik === this.trenutniJezik) {
+        for (let element of data.krunice) {
+          this.listaKrunica.push(element);
+        }
+      }
+      return null;
     });
   };
 
@@ -166,12 +201,6 @@ class KrunicaStore {
       if (data.id === this.aktivnoOtajstvo) {
         this.prijevodOtajstvatext = data.text;
       }
-    });
-  }
-
-  getlistaSvihJezika() {
-    this.listaJezika = getListaZemalja().map((data) => {
-      return { label: data.jezik, value: data.jezik };
     });
   }
 
@@ -194,7 +223,7 @@ class KrunicaStore {
     this.zrno++;
   };
 
-  // mijenja zrno nazad
+  // mijenja zrno unazad
   nazad = () => {
     if (this.zrno === -1) {
       return;
@@ -217,6 +246,14 @@ class KrunicaStore {
     }
     if (this.aktivniDan === 'cet') {
       this.aktivnoOtajstvo = 'otajstvoSvjetla';
+    }
+  };
+
+  // promjeni Krunicu
+  promjeniKrunicu = (e) => {
+    this.promjeniAktivnuKrunicu(e.target.value);
+    if (this.zrno === 61 && this.trenutnaKrunica === 'rita') {
+      this.nazad();
     }
   };
 }

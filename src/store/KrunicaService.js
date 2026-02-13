@@ -1,17 +1,5 @@
 import { hrvatski } from './language/Hrvatski';
 import { english } from './language/Engleski';
-import { dutch } from './language/Nizozemski';
-import { italian } from './language/Talijanski';
-import { spanish } from './language/Spanjolski';
-import { chinese } from './language/Chinese';
-import { hindustani } from './language/Hindustani ';
-import { french } from './language/French';
-import { portuguese } from './language/Portuguese';
-import { russian } from './language/Russian';
-import { german } from './language/German';
-import { arabic } from './language/Arabic';
-import { japanese } from './language/Japanese';
-import { newlanguage } from './language/NewLanguage';
 
 // otajstva
 export const getOtajstva = () => [
@@ -25,18 +13,7 @@ export const getOtajstva = () => [
 const listaZemalja = () => [
   hrvatski,
   english,
-  dutch,
-  italian,
-  spanish,
-  chinese,
-  hindustani,
-  french,
-  portuguese,
-  russian,
-  german,
-  arabic,
-  japanese,
-  newlanguage,
+  // dutch,
 ];
 export const getListaZemalja = () => {
   return listaZemalja();

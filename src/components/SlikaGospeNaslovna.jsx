@@ -55,8 +55,9 @@ function SlikaGospeNaslovna() {
               {daniTjedan[6].label}- {otajstvoSlavno}
             </div>
           </div>
-          <div className="autor">
-            alenskupnjak@yahoo.com https://github.com/alenskupnjak/reactKrunica
+          <div className="autor">alenskupnjak@yahoo.com</div>
+          <div className="git">
+            https://github.com/alenskupnjak/reactKrunica
           </div>
         </div>
       </div>

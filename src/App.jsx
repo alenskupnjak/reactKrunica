@@ -33,7 +33,9 @@ const useStyles = makeStyles((theme) => ({
 
 function App() {
   const classes = useStyles();
-  const { zrno, prijevodOtajstvatext } = storeKrunica;
+  const { zrno, prijevodOtajstvatext, trenutnaKrunica, aktivnaZemlja } =
+    storeKrunica;
+  const { krunice } = aktivnaZemlja;
   return (
     <Fragment>
       <Grid item xs={12} sm alignItems="center" className={classes.container}>
@@ -41,17 +43,18 @@ function App() {
         <Krunica />
         <Povratak />
         <Navigacija />
-        {zrno !== -1 &&
-          zrno !== 0 &&
-          zrno !== 16 &&
-          zrno !== 27 &&
-          zrno !== 38 &&
-          zrno !== 49 &&
-          zrno !== 60 && (
-            <div className={classes.zaglavlje}>
-              <span>{prijevodOtajstvatext} †</span>
-            </div>
-          )}
+        {zrno !== -1 && trenutnaKrunica === 'gospa' && (
+          <div className={classes.zaglavlje}>
+            <span>{prijevodOtajstvatext} †</span>
+          </div>
+        )}
+        {zrno !== -1 && trenutnaKrunica === 'rita' && (
+          <div className={classes.zaglavlje}>
+            <span>
+              {krunice.find((k) => k.value === trenutnaKrunica)?.label} †
+            </span>
+          </div>
+        )}
         {/* <DireknoNaZrno></DireknoNaZrno> */}
       </Grid>
     </Fragment>

@@ -72,6 +72,7 @@ import SlavaOcu from './SlavaOcu';
 import ZrnoDeset from './ZrnoDeset';
 import KrajKrunice from './KrajKrunice';
 import SlikaGospeNaslovna from './SlikaGospeNaslovna';
+import SlikaRitaNaslovna from './SlikaRitaNaslovna';
 import ZrnoText from './ZrnoText';
 import OmojIsuse from './OmojIsuse';
 
@@ -146,22 +147,28 @@ const useStyles = makeStyles((theme) => ({
 
 function Krunica() {
   const classes = useStyles();
-  const { zrno } = storeKrunica;
+  const { zrno, trenutnaKrunica } = storeKrunica;
   var sirina = window.innerWidth;
   var visina = window.innerHeight * 0.8;
+  // console.log('zrno=', zrno);
 
   return (
     <div className={classes.slikaKrunice}>
       <Container>
         <ZrnoText />
-        {zrno === -1 && <SlikaGospeNaslovna />}
+        {zrno === -1 &&
+          (trenutnaKrunica === 'gospa' ? (
+            <SlikaGospeNaslovna />
+          ) : (
+            <SlikaRitaNaslovna />
+          ))}
         {zrno === 0 && <ApostolskoVjerovanje />}
         {zrno === 1 && <OceNas />}
         {zrno === 2 && <Zrno />}
         {zrno === 3 && <Zrno />}
         {zrno === 4 && <Zrno />}
         {zrno === 5 && <SlavaOcu />}
-        {zrno === 5 && <OmojIsuse />}
+        {zrno === 5 && trenutnaKrunica === 'gospa' && <OmojIsuse />}
         {zrno === 6 && <OceNas />}
         {zrno === 7 && <Zrno />}
         {zrno === 8 && <Zrno />}

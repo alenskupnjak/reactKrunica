@@ -24,14 +24,35 @@ const useStyles = makeStyles((theme) => ({
 function OceNas() {
   const classes = useStyles();
   const {
-    aktivnaZemlja: { oceNas, oceNasText },
+    aktivnaZemlja: { oceNas, oceNasText, krunice },
+    trenutnaKrunica,
+    zrno,
   } = storeKrunica;
 
   return (
     <Fragment>
       <div className={classes.opisMolitve}>
-        <strong>{oceNas}</strong>
-        {oceNasText}
+        <div>
+          {trenutnaKrunica === 'rita' &&
+            zrno === 6 &&
+            krunice.find((k) => k.value === trenutnaKrunica)?.otajstvo1}
+          {trenutnaKrunica === 'rita' &&
+            zrno === 17 &&
+            krunice.find((k) => k.value === trenutnaKrunica)?.otajstvo2}
+          {trenutnaKrunica === 'rita' &&
+            zrno === 28 &&
+            krunice.find((k) => k.value === trenutnaKrunica)?.otajstvo3}
+          {trenutnaKrunica === 'rita' &&
+            zrno === 39 &&
+            krunice.find((k) => k.value === trenutnaKrunica)?.otajstvo4}
+          {trenutnaKrunica === 'rita' &&
+            zrno === 50 &&
+            krunice.find((k) => k.value === trenutnaKrunica)?.otajstvo5}
+        </div>
+        <div style={{ marginTop: 15 }}>
+          <strong>{oceNas}</strong>
+          {oceNasText}
+        </div>
         <Amen />
       </div>
     </Fragment>

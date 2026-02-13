@@ -1,7 +1,7 @@
 import React from 'react';
+import { observer } from 'mobx-react';
 import { makeStyles } from '@mui/styles';
 import { storeKrunica } from '../store/KrunicaStore';
-import { observer } from 'mobx-react';
 import Amen from './Amen';
 
 const useStyles = makeStyles((theme) => ({
@@ -34,13 +34,14 @@ const useStyles = makeStyles((theme) => ({
 
 function ApostolskoVjerovanje() {
   const classes = useStyles();
-  const { aktivnaZemlja } = storeKrunica;
+  const { aktivnaZemlja, trenutnaKrunica } = storeKrunica;
   const {
     uImeOcaSina,
     isuse,
     apostolskoUvod,
     apostolskoVjerovanje,
     apostolskoVjerovanjeText,
+    krunice,
   } = aktivnaZemlja;
 
   return (
@@ -48,11 +49,28 @@ function ApostolskoVjerovanje() {
       <div className={classes.opisMolitve}>
         <div>
           <strong>{uImeOcaSina}</strong>
+          <Amen />
         </div>
-        <div>
+        <div style={{ marginTop: 10 }}>
           <strong>{isuse}</strong>
           {apostolskoUvod}
         </div>
+        {trenutnaKrunica === 'rita' && (
+          <div style={{ marginTop: 3, marginBottom: 3 }}>
+            {
+              krunice.find((k) => k.value === trenutnaKrunica)
+                ?.bozePriteciUpomoc
+            }
+          </div>
+        )}
+        {trenutnaKrunica === 'rita' && (
+          <div style={{ marginTop: 3, marginBottom: 3 }}>
+            {
+              krunice.find((k) => k.value === trenutnaKrunica)
+                ?.gospodinePohitPomognes
+            }
+          </div>
+        )}
         <div>
           <strong>{apostolskoVjerovanje}</strong>
         </div>

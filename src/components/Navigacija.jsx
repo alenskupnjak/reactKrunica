@@ -54,7 +54,7 @@ const useStyles = makeStyles((theme) => ({
 
 function Navigacija() {
   const classes = useStyles();
-  const { zrno, nazad, naprijed } = storeKrunica;
+  const { zrno, nazad, naprijed, trenutnaKrunica } = storeKrunica;
 
   return (
     <div className={classes.opisZrna}>
@@ -78,18 +78,19 @@ function Navigacija() {
         </div>
       }
       <div className={classes.nivo}>
-        {zrno !== 61 && (
-          <div>
-            <Avatar
-              src={papinskiGrb}
-              style={{ borderRadius: 20, color: 'transparent' }}
-              onClick={() => {
-                naprijed();
-              }}
-              className={'pulsiranjeDesno'}
-            />
-          </div>
-        )}
+        {zrno !== 61 &&
+          (zrno === 60 && trenutnaKrunica === 'rita' ? null : (
+            <div>
+              <Avatar
+                src={papinskiGrb}
+                style={{ borderRadius: 20, color: 'transparent' }}
+                onClick={() => {
+                  naprijed();
+                }}
+                className={'pulsiranjeDesno'}
+              />
+            </div>
+          ))}
         {(zrno === -1 || zrno === 0) && (
           <ArrowRightAltIcon
             onClick={() => {
