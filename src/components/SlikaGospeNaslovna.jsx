@@ -12,6 +12,9 @@ function SlikaGospeNaslovna() {
     otajstvoSlavno,
     otajstvoSvjetla,
     otajstvoZalosno,
+    krunicaKrozKorizma,
+    krunicaKrozBozic,
+    krunicaKrozUskrs,
   } = aktivnaZemlja;
 
   return (
@@ -55,6 +58,9 @@ function SlikaGospeNaslovna() {
               {daniTjedan[6].label}- {otajstvoSlavno}
             </div>
           </div>
+          <div className="text-srednji-opis">{krunicaKrozKorizma}</div>
+          <div className="text-srednji-opis">{krunicaKrozBozic}</div>
+          <div className="text-srednji-opis">{krunicaKrozUskrs}</div>
           <div className="autor">alenskupnjak@yahoo.com</div>
           <div className="git">
             https://github.com/alenskupnjak/reactKrunica

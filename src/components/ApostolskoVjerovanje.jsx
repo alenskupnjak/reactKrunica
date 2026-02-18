@@ -9,6 +9,8 @@ const useStyles = makeStyles((theme) => ({
     justifyContent: 'space-between',
     textAlign: 'center',
     fontSize: '1.3rem',
+    margin: 'auto',
+    width: '100%',
   },
   [theme.breakpoints.up('sm')]: {
     border: '1px solid #ece7e7',
@@ -44,6 +46,8 @@ function ApostolskoVjerovanje() {
     krunice,
   } = aktivnaZemlja;
 
+  // const class10 =
+
   return (
     <React.Fragment>
       <div className={classes.opisMolitve}>
@@ -52,7 +56,7 @@ function ApostolskoVjerovanje() {
           <Amen />
         </div>
         <div style={{ marginTop: 10 }}>
-          <strong>{isuse}</strong>
+          O, <strong>{isuse} </strong>
           {apostolskoUvod}
         </div>
         {trenutnaKrunica === 'rita' && (

@@ -61,7 +61,7 @@ export const hrvatski = {
   zdravoKraljice:
     'Zdravo Kraljice, Majko milosrđa, živote, slasti i ufanje naše, zdravo!\n K tebi vapijemo prognani sinovi Evini. \n K tebi uzdišemo tugujući i plačući u ovoj suznoj dolini. \n Svrni, dakle, Zagovornice naša one svoje milostive oči na nas te nam poslije ovoga progonstva pokaži Isusa, blagoslovljeni plod utrobe svoje. \n O blaga, o mila, o slatka Djevice Marijo.',
   apostolskoUvod:
-    ', to je tebi za ljubav, za obraćenje grješnika i kao naknada za uvrede koje se nanose Bezgrešnom Srcu Marijinu.',
+    ', to je Tebi za ljubav, za obraćenje grješnika i kao naknada za uvrede koje se nanose Bezgrešnom Srcu Marijinu.',
   apostolskoVjerovanje: 'Apostolsko Vjerovanje',
   apostolskoVjerovanjeText:
     'Vjerujem u Boga, Oca svemogućega, Stvoritelja neba i zemlje. I u Isusa Krista, Sina njegova jedinoga, Gospodina našega, koji je začet po Duhu Svetom, rođen od Marije Djevice, mučen pod Poncijem Pilatom, raspet, umro i pokopan; sašao nad pakao; treći dan uskrsnuo od mrtvih; uzašao na nebesa, sjedi o desnu Boga Oca svemogućega; odonud će doći suditi žive i mrtve. Vjerujem u Duha Svetoga, svetu Crkvu katoličku, općinstvo svetih, oproštenje grijeha, uskrsnuće tijela, i život vječni.',
@@ -159,4 +159,10 @@ export const hrvatski = {
   petaDeseticaSlavna: 'Isus, koji je Tebe Djevice, na nebu okrunio!',
   petaDeseticaRadosna: 'Isus, koga si Djevice, u hramu našla!',
   petaDeseticaSvjetla: 'Isus, koji nam se u otajstvu euharistije darovao!',
+  krunicaKrozKorizma:
+    '- tijekom korizmenog vremena i Vazmenog trodnevlja žalosna otajstva (od Pepelnice do uskrsnog bdijenja na Veliku subotu)',
+  krunicaKrozBozic:
+    '- tijekom božićnog vremena (od Badnjaka do blagdana Krštenja Gospodinova) radosna otajstva i otajstva svjetla',
+  krunicaKrozUskrs:
+    '- tijekom uskrsnog vremena (od uskrsnog bdijenja na Veliku subotu do svetkovine Duhova) slavna otajstva i otajstva svjetla',
 };

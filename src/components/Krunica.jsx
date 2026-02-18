@@ -74,7 +74,6 @@ import KrajKrunice from './KrajKrunice';
 import SlikaGospeNaslovna from './SlikaGospeNaslovna';
 import SlikaRitaNaslovna from './SlikaRitaNaslovna';
 import ZrnoText from './ZrnoText';
-import OmojIsuse from './OmojIsuse';
 
 const useStyles = makeStyles((theme) => ({
   zaglavlje: {
@@ -103,7 +102,7 @@ const useStyles = makeStyles((theme) => ({
     display: 'block',
     top: '-15px',
     left: '0',
-    opacity: '0.1',
+    opacity: '0.05',
   },
   slomiLiniju: {
     whiteSpace: 'pre-line',
@@ -126,7 +125,7 @@ const useStyles = makeStyles((theme) => ({
       top: '-10px',
       left: '-50%',
       width: '300px',
-      opacity: '0.10',
+      opacity: '0.05',
     },
     slikaKrunice: {
       position: 'relative',
@@ -164,11 +163,10 @@ function Krunica() {
           ))}
         {zrno === 0 && <ApostolskoVjerovanje />}
         {zrno === 1 && <OceNas />}
-        {zrno === 2 && <Zrno />}
-        {zrno === 3 && <Zrno />}
-        {zrno === 4 && <Zrno />}
+        {zrno === 2 && <Zrno /> /**  umnoži vjeru   **/}
+        {zrno === 3 && <Zrno /> /**  učvrsti ufanje **/}
+        {zrno === 4 && <Zrno /> /**  usavrši ljubav **/}
         {zrno === 5 && <SlavaOcu />}
-        {zrno === 5 && trenutnaKrunica === 'gospa' && <OmojIsuse />}
         {zrno === 6 && <OceNas />}
         {zrno === 7 && <Zrno />}
         {zrno === 8 && <Zrno />}

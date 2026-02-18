@@ -39,7 +39,7 @@ export default observer(function Menu() {
     getnazivdanTjedan,
     promjeniDanUTjednu,
     aktivniDan,
-    aktivnaZemlja: { naslovna02, krunice },
+    aktivnaZemlja: { naslovna02 },
   } = storeKrunica;
   const classes = useStyles();
 

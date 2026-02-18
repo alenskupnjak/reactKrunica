@@ -36,6 +36,8 @@ function App() {
   const { zrno, prijevodOtajstvatext, trenutnaKrunica, aktivnaZemlja } =
     storeKrunica;
   const { krunice } = aktivnaZemlja;
+  const nePrikazi = [-1, 0, 16, 27, 38, 49, 60].includes(zrno);
+
   return (
     <Fragment>
       <Grid item xs={12} sm alignItems="center" className={classes.container}>
@@ -43,19 +45,18 @@ function App() {
         <Krunica />
         <Povratak />
         <Navigacija />
-        {zrno !== -1 && trenutnaKrunica === 'gospa' && (
+        {!nePrikazi && trenutnaKrunica === 'gospa' && (
           <div className={classes.zaglavlje}>
             <span>{prijevodOtajstvatext} †</span>
           </div>
         )}
-        {zrno !== -1 && trenutnaKrunica === 'rita' && (
+        {!nePrikazi && trenutnaKrunica === 'rita' && (
           <div className={classes.zaglavlje}>
             <span>
               {krunice.find((k) => k.value === trenutnaKrunica)?.label} †
             </span>
           </div>
         )}
-        {/* <DireknoNaZrno></DireknoNaZrno> */}
       </Grid>
     </Fragment>
   );

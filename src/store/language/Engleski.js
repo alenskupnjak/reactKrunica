@@ -169,4 +169,10 @@ export const english = {
   petaDeseticaRadosna: 'Jesus, whom you found, Virgin, in the temple!',
   petaDeseticaSvjetla:
     'Jesus, who was given to us in the mystery of the Eucharist!',
+  krunicaKrozKorizma:
+    '- during the Lenten season and the Paschal Triduum, the Sorrowful Mysteries (from Ash Wednesday until the Easter Vigil on Holy Saturday)',
+  krunicaKrozBozic:
+    '- during the Christmas season (from Christmas Eve until the Feast of the Baptism of the Lord), the Joyful Mysteries and the Mysteries of Light)',
+  krunicaKrozUskrs:
+    '- during the Easter season (from the Easter Vigil on Holy Saturday until the Solemnity of Pentecost), the Glorious Mysteries and the Mysteries of Light',
 };

@@ -17,6 +17,15 @@ body {
   color: #263238 !important;
 }
 
+.text-srednji-opis {
+  display: block;
+  width: 100%;
+  text-align: justify;
+  font-size: 1rem;
+  padding: 0.3rem;
+  color: #263238 !important;
+}
+
 /* Mobile - aktivira se na sve manje od 768 px*/
 @media only screen and (max-width: 768px) {
   .uljepsaj_sliku {
