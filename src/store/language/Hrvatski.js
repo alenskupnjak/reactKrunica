@@ -1,19 +1,20 @@
 export const hrvatski = {
   id: 'hr',
   jezik: 'Hrvatski',
-  naslovna01: 'Hvaljen Isus i Marija!',
-  naslovna02: 'Gospina krunica',
+  idJezik: 'Hr',
   krunice: [
     {
       value: 'gospa',
-      label: 'Gospina Krunica',
+      label: 'Gospina krunica',
+      pozdrav: 'Hvaljen Isus i Marija!',
       vjera: 'Isus, koji neka nam umnoži vjeru.',
       ufanje: 'Isus, koji neka nam učvrsti ufanje.',
       ljubav: 'Isus, koji neka nam usavrši ljubav.',
     },
     {
       value: 'rita',
-      label: 'Krunica svete Rite',
+      label: 'Krunica sv. Rite',
+      pozdrav: 'Sveta Rito, zaštitnice nemogućih slučajeva, moli za nas.',
       vjera: 'Isus, koji neka nam po zagovoru svete Rite umnoži vjeru!',
       ufanje: 'Isus, koji neka nam po zagovoru svete Rite učvrsti ufanje!',
       ljubav: 'Isus, koji neka nam po zagovoru svete Rite usavrši ljubav!',
@@ -29,16 +30,57 @@ export const hrvatski = {
         'Sveta Rito, Ti si u svom utočištu tijelo stezala lancima, postom i patnjom za ljubav Gospodina Isusa Krista, molim te pomozi i meni da i ja mogu činiti pokoru, obuzdati svoje strasti, živjeti i svjedočiti ljubav Isusovu.',
       otajstvo5:
         'Sveta Rito, onaj krvavi trn koji je probo tvoje čelo za Tebe je nebeski izvor koji ublažava tvoju bol i nagrada za strpljivost koju si toliko puta pokazala u svojim životnim situacijama u naglosti i srditosti svoga muža, pomozi i meni da i ja imam potrebnu strpljivost za svoga života.',
+      opis: 'Na čelu je zadobila ranu koja ju je podsjećala na Isusovu trnovu krunu. Narod ju je odmah nakon smrti počeo štovati kao sveticu. Zaštitnica je bespomoćnih i beznadnih slučajeva',
+    },
+    {
+      value: 'blazenogOca',
+      label: 'Molitva blaženog oca',
+      ref1: 'Oče, stavljam se u tvoje ruke, čini sa mnom po svojoj volji ma kakva ona bila, zahvaljujem ti.',
+      ref2: 'Spreman sam na sve, prihvaćam sve, samo da se u meni i u svim stvorenjima vrši tvoja volja.',
+      ref3: 'Ne želim ništa drugo, Oče. Predajem ti svoju dušu, predajem ti je sa svom ljubavi koju imam, jer te ljubim',
+      ref4: 'i osjećam potrebu da se darujem tebi, da se predam u tvoje ruke bez granica, bez mjere, s jednim bezgraničnim pouzdanjem, jer si ti moj Otac.',
+    },
+    {
+      value: 'gertruda',
+      label: 'Krunica sv. Gertrude',
+      pozdrav: 'Sveta Gertrudo, moli za nas.',
+      vjera: 'Isus.',
+      ufanje: 'Isus.',
+      ljubav: 'Isus.',
+      vjecniOce:
+        'Vječni Oče, prikazujem Ti predragocjenu Krv Tvojega božanskoga Sina Isusa Krista, zajedno sa svim svetim misama koje se danas slave po čitavom svijetu, za duše u čistilištu, za grešnike u Crkvi, za grešnike u mojoj kući i u mojoj obitelji te za svu nerođenu djecu.',
+      presvetoSrceIsusovo:
+        'Presveto Srce Isusovo, otvori srca i um grješnika za istinu i svjetlo Božje. Bezgrješno Srce Marijino, moli za obraćenje grešnika i za cijeli svijet.',
+      opisObecanjaIsusa:
+        'Isus je obećao sv. Gertrudi da će svaki put kada se izmoli ova molitva pa i ako se izmoli više puta dnevno osloboditi tisuću duša iz čistilišta. U ovoj krunici ta se molitva moli pedeset puta. Ako se ova krunica izmoli samo jedanput, Isus će osloboditi 50 000 duša iz čistilišta. Sveta Gertruda mnogo je molila za siromašne duše u čistilištu. Misama, pokorom i dobrim djelima mnogim dušama je skratila čistilišne muke i otvorila im vrata nebeska. Dok bi svećenik na svetoj misi podizao hostiju, ona bi molila: Gospodine, Sveti Oče, prikazujem Ti svetu hostiju za sve one koji su na zemlji, u čistilištu i na Nebu U tome trenutku promatrala bi mnoge izbavljenike na prolazu iz čistilišnih muka u Nebo.',
+    },
+    {
+      value: 'bozijeMilosrde',
+      label: 'Krunica Božijeg Milosrđa',
+      pozdrav: 'Isuse, uzdam se u Tebe!',
+      vjera: 'Isus.',
+      vjecniOce:
+        'Vječni Oče, prikazujem ti tijelo i krv, dušu i božanstvo preljubljenoga Sina tvojega, Gospodina našega Isusa Krista, kao zadovoljštinu za grijehe naše i cijeloga svijeta.',
+      pregorkaMuka:
+        'Po njegovoj pregorkoj muci, budi milosrdan nama i cijelomu svijetu.',
+      krajKrunice:
+        'Sveti Bože, Sveti Jaki Bože, Sveti Besmrtni Bože, smiluj se nama i cijelome svijetu.',
+      zakljucnaMolitvaKrvi:
+        'O Krvi i Vodo što potekoste iz Srca Isusova kao izvor milosrđa za nas, uzdam se u tebe!',
+      zakljucnaMolitvaMarijo: 'Marijo, Majko milosrđa, moli za nas!',
+      zakljucnaMolitvaIsuse: 'Isuse, uzdam se u tebe!',
+      zakljucnaMolitvaGospodine: 'Smiluj se nama i cijelomu svijetu, Gospodine',
+      opis: 'Krunica Božanskog milosrđa je vjerska molitva i oblik pobožnosti koji temelji svoje uvjerenje na dobročinstvu i milosrđu koje Bog iskazuje prema svim ljudima. Njezin tekst potječe iz duhovnih iskustava svete Faustine Kowalske, redovnice iz Poljske koja je živjela u 20. stoljeću.',
     },
   ],
   daniTjedan: [
-    { value: 'pon', label: 'Ponedeljak' },
-    { value: 'uto', label: 'Utorak' },
-    { value: 'sri', label: 'Srijeda' },
-    { value: 'cet', label: 'Četvrtak' },
-    { value: 'pet', label: 'Petak' },
-    { value: 'sub', label: 'Subota' },
-    { value: 'ned', label: 'Nedelja' },
+    { value: 'pon', label: 'Pon' },
+    { value: 'uto', label: 'Uto' },
+    { value: 'sri', label: 'Sri' },
+    { value: 'cet', label: 'Čet' },
+    { value: 'pet', label: 'Pet' },
+    { value: 'sub', label: 'Sub' },
+    { value: 'ned', label: 'Ned' },
   ],
   otajstvoSvjetla: 'Svijetla otajstva',
   otajstvoZalosno: 'Žalosna otajstva',
@@ -165,4 +207,153 @@ export const hrvatski = {
     '- tijekom božićnog vremena (od Badnjaka do blagdana Krštenja Gospodinova) radosna otajstva i otajstva svjetla',
   krunicaKrozUskrs:
     '- tijekom uskrsnog vremena (od uskrsnog bdijenja na Veliku subotu do svetkovine Duhova) slavna otajstva i otajstva svjetla',
+  litanijeBozanskogMilosrdja: [
+    { tekst: 'Gospodine, smiluj se!', odgovor: '' },
+    { tekst: 'Kriste, smiluj se!', odgovor: '' },
+    { tekst: 'Gospodine, smiluj se!', odgovor: '' },
+    { tekst: 'Kriste, čuj nas!', odgovor: '' },
+    { tekst: 'Kriste, usliši nas!', odgovor: '' },
+    { tekst: 'Oče nebeski, Bože, smiluj nam se!', odgovor: '' },
+    { tekst: 'Sine, Otkupitelju svijeta, Bože, smiluj nam se!', odgovor: '' },
+    { tekst: 'Duše Sveti, Bože, smiluj nam se!', odgovor: '' },
+    { tekst: 'Sveto Trojstvo, jedan Bože, smiluj nam se!', odgovor: '' },
+    {
+      tekst: 'Milosrđe Božje, ti neshvatljiva tajno Presvetoga Trojstva',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, ti izrazu Njegove najveće moći',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje si se objavilo u stvaranju nebeskih duhova',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje nas iz ništavila pozvalo u život',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje obuhvaćaš čitav svijet',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje nam daruješ besmrtan život',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje nas zaštićuješ od zasluženih kazna',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje nas oslobađaš od bijede grijeha',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst:
+        'Milosrđe Božje, koje nam u Riječi što je Tijelo postala daruješ opravdanje',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje se na nas izlijevaš iz rana Kristovih',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje nam izvireš iz Presvetoga Srca',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst:
+        'Milosrđe Božje, koje si nam dalo Presvetu Djevicu za Majku milosrđa',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst:
+        'Milosrđe Božje, vidljivo u ustanovljenju Crkve koja obuhvaća cijeli svijet',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst:
+        'Milosrđe Božje, vidljivo u ustanovljenju i dijeljenju svetih sakramenata',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, neograničeno u sakramentu krštenja i pokore',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, neizmjerno u sakramentu oltara i svećeništva',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje si nas pozvalo k svetoj vjeri',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, u obraćenju grješnika',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje posvećuješ pravednike',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje usavršuješ svete',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, vrelo bolesnicima i patnicima',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, utjeho i blago svih onih koji su skršena srca',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, ufanje onih koji očajavaju',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje uvijek i svugdje pratiš sve ljude',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje nas ispunjaš milostima',
+      odgovor: 'uzdam se u tebe!',
+    },
+    { tekst: 'Milosrđe Božje, mire umirućih', odgovor: 'uzdam se u tebe!' },
+    {
+      tekst: 'Milosrđe Božje, koje nas čuvaš od paklenoga ognja',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, koje olakšavaš patnje dušama u čistilištu',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, ti slasti i neizmjerna radosti sviju svetih',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, beskrajno u svim tajnama vjere',
+      odgovor: 'uzdam se u tebe!',
+    },
+    {
+      tekst: 'Milosrđe Božje, neiscrpivi izvore čudesa',
+      odgovor: 'uzdam se u tebe!',
+    },
+
+    {
+      tekst: 'Bog je milosrdan i pun samilosti, spor na srdžbu i pun dobrote.',
+      odgovor: '',
+    },
+    { tekst: 'Zato ću dovijeka klicati milosrđu Božanskom.', odgovor: '' },
+
+    {
+      naslov: 'Pomolimo se:',
+      tekst:
+        'O, vječni Bože, čije je milosrđe neistraživo i čije je blago smilovanja neiscrpivo, milosno pogledaj na nas i umnoži u nama svoje milosrđe da u teškim trenutcima ne očajavamo i ne budemo obeshrabreni, nego da se predamo s velikim pouzdanjem u tvoju svetu volju, koja je sama ljubav i smilovanje! Po Gospodinu našemu Isusu Kristu, Kralju milosrđa, koji nam s tobom i Duhom Svetim iskazuje milosrđe u sve vijeke vjekova. Amen.',
+      odgovor: '',
+    },
+  ],
 };

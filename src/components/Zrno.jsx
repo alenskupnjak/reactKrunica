@@ -5,6 +5,7 @@ import ZdravoMarijaPocetak from './ZdravoMarijaPocetak';
 import ZdravoMarijaKraj from './ZdravoMarijaKraj';
 import Amen from './Amen';
 import { makeStyles } from '@mui/styles';
+import { getColor } from '../store/boje';
 
 const useStyles = makeStyles((theme) => ({
   opisMolitve: {
@@ -24,15 +25,22 @@ const useStyles = makeStyles((theme) => ({
       margin: 'auto',
     },
   },
-  zeleno: {
-    color: '#1b921b',
+  gospa: {
+    color: getColor(2),
     animation: `$pomakDesno 1000ms ${theme.transitions.easing.easeInOut}`,
     '&:hover': {
       color: 'green',
     },
   },
-  roza: {
-    color: '#924b1b',
+  rita: {
+    color: getColor(1),
+    animation: `$pomakDesno 1000ms ${theme.transitions.easing.easeInOut}`,
+    '&:hover': {
+      color: 'green',
+    },
+  },
+  gertruda: {
+    color: getColor(0),
     animation: `$pomakDesno 1000ms ${theme.transitions.easing.easeInOut}`,
     '&:hover': {
       color: 'green',
@@ -54,19 +62,26 @@ function Zrno() {
   const classes = useStyles();
   const { aktivnaZemlja, aktivnoOtajstvo, zrno, trenutnaKrunica } =
     storeKrunica;
-
   const { krunice } = aktivnaZemlja;
 
+  // console.log('zrno=', zrno, 'trenutnaKrunica', trenutnaKrunica);
   //  {krunice.find((k) => k.value === trenutnaKrunica)?.label}
 
   return (
     <React.Fragment>
       <div className={classes.opisMolitve}>
-        <ZdravoMarijaPocetak />
+        {(zrno === 2 ||
+          zrno === 3 ||
+          zrno === 4 ||
+          trenutnaKrunica !== 'gertruda') && <ZdravoMarijaPocetak />}
         <div>
           <div
             className={
-              trenutnaKrunica === 'gospa' ? classes.zeleno : classes.roza
+              trenutnaKrunica === 'gospa'
+                ? classes.gospa
+                : trenutnaKrunica === 'gertruda'
+                  ? classes.gertruda
+                  : classes.rita
             }
             title={zrno}
           >
@@ -81,6 +96,10 @@ function Zrno() {
               zrno > 6 &&
               zrno < 16 &&
               aktivnaZemlja.prvaDeseticaRita}
+            {trenutnaKrunica === 'gertruda' &&
+              zrno > 6 &&
+              zrno < 16 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.vjecniOce}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
               trenutnaKrunica === 'gospa' &&
               zrno > 6 &&
@@ -106,6 +125,10 @@ function Zrno() {
               zrno > 17 &&
               zrno < 27 &&
               aktivnaZemlja.drugaDeseticaRita}
+            {trenutnaKrunica === 'gertruda' &&
+              zrno > 17 &&
+              zrno < 27 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.vjecniOce}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
               trenutnaKrunica === 'gospa' &&
               zrno > 17 &&
@@ -131,6 +154,10 @@ function Zrno() {
               zrno > 28 &&
               zrno < 38 &&
               aktivnaZemlja.trecaDeseticaRita}
+            {trenutnaKrunica === 'gertruda' &&
+              zrno > 28 &&
+              zrno < 38 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.vjecniOce}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
               trenutnaKrunica === 'gospa' &&
               zrno > 28 &&
@@ -156,6 +183,10 @@ function Zrno() {
               zrno > 39 &&
               zrno < 49 &&
               aktivnaZemlja.cetvrtaDeseticaRita}
+            {trenutnaKrunica === 'gertruda' &&
+              zrno > 39 &&
+              zrno < 49 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.vjecniOce}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
               trenutnaKrunica === 'gospa' &&
               zrno > 39 &&
@@ -181,6 +212,10 @@ function Zrno() {
               zrno > 50 &&
               zrno < 60 &&
               aktivnaZemlja.petaDeseticaRita}
+            {trenutnaKrunica === 'gertruda' &&
+              zrno > 50 &&
+              zrno < 60 &&
+              krunice.find((k) => k.value === trenutnaKrunica)?.vjecniOce}
             {aktivnoOtajstvo === 'otajstvoZalosno' &&
               trenutnaKrunica === 'gospa' &&
               zrno > 50 &&
@@ -203,7 +238,10 @@ function Zrno() {
               aktivnaZemlja.petaDeseticaSvjetla}
           </div>
         </div>
-        <ZdravoMarijaKraj />
+        {(zrno === 2 ||
+          zrno === 3 ||
+          zrno === 4 ||
+          trenutnaKrunica !== 'gertruda') && <ZdravoMarijaKraj />}
         <Amen />
       </div>
     </React.Fragment>

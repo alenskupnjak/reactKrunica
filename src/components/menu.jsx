@@ -29,6 +29,7 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 export default observer(function Menu() {
+  const classes = useStyles();
   const {
     promjeniJezik,
     trenutniJezik,
@@ -39,21 +40,22 @@ export default observer(function Menu() {
     getnazivdanTjedan,
     promjeniDanUTjednu,
     aktivniDan,
-    aktivnaZemlja: { naslovna02 },
+    aktivnaZemlja,
   } = storeKrunica;
-  const classes = useStyles();
+  const { krunice } = aktivnaZemlja;
 
   // Tab vrijednost u Browseru
-  document.title = naslovna02;
-  // console.log('003', getlistaKrunica);
+
+  document.title = krunice.find((k) => k.value === trenutnaKrunica)?.label;
+  // console.log('Menu', getlistaKrunica);
 
   return (
     <div className={classes.menu}>
-      <Toolbar variant="dense" style={{ margin: 'auto' }}>
+      <Toolbar variant="dense" style={{ marginLeft: '0' }}>
         <TextField
           sx={{
             '& .MuiSelect-select': {
-              fontSize: 14,
+              fontSize: 12,
             },
           }}
           fullWidth
@@ -69,7 +71,7 @@ export default observer(function Menu() {
               <MenuItem
                 key={option.value}
                 value={option.value}
-                sx={{ fontSize: 16 }}
+                sx={{ fontSize: 20 }}
               >
                 {option.label}
               </MenuItem>
@@ -77,9 +79,8 @@ export default observer(function Menu() {
           })}
         </TextField>
         <TextField
-          // fullWidth
           sx={{
-            width: 200,
+            width: 120,
             '& .MuiSelect-select': {
               fontSize: 14,
             },
@@ -95,17 +96,20 @@ export default observer(function Menu() {
             <MenuItem
               key={option.value}
               value={option.value}
-              style={{ fontSize: 16 }}
+              style={{ fontSize: 20 }}
             >
               {option.label}
             </MenuItem>
           ))}
         </TextField>
         <TextField
-          disabled={trenutnaKrunica === 'rita'}
-          // fullWidth
+          disabled={
+            trenutnaKrunica === 'rita' ||
+            trenutnaKrunica === 'gertruda' ||
+            trenutnaKrunica === 'bozijeMilosrde'
+          }
           sx={{
-            width: 200,
+            width: 135,
             '& .MuiSelect-select': {
               fontSize: 14,
             },
@@ -121,7 +125,7 @@ export default observer(function Menu() {
             <MenuItem
               key={dan.value}
               value={dan.value}
-              style={{ fontSize: 16 }}
+              style={{ fontSize: 20 }}
             >
               {dan.label}
             </MenuItem>

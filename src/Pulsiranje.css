@@ -170,3 +170,39 @@
     opacity: 0;
   }
 }
+
+/* Povratak desno */
+.povratak {
+  position: absolute;
+  top: -50px;
+  right: -120px;
+  border-radius: 50%;
+  color: black;
+  z-index: 120;
+  -webkit-transition-property: -webkit-transform;
+  -webkit-transition-duration: 2s;
+  -moz-transition-property: -moz-transform;
+  -moz-transition-duration: 2s;
+  -webkit-animation-name: povratak;
+  -webkit-animation-duration: 2s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-animation-timing-function: linear;
+  transition-property: -moz-transform;
+  transition-duration: 1s;
+  animation-name: povratak;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+  animation-timing-function: linear;
+}
+
+@keyframes povratak {
+  from {
+    transform: translateX(0%) scale(1.5);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(0%) scale(0.8);
+    opacity: 0;
+  }
+}

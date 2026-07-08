@@ -46,8 +46,6 @@ function ApostolskoVjerovanje() {
     krunice,
   } = aktivnaZemlja;
 
-  // const class10 =
-
   return (
     <React.Fragment>
       <div className={classes.opisMolitve}>
@@ -55,10 +53,12 @@ function ApostolskoVjerovanje() {
           <strong>{uImeOcaSina}</strong>
           <Amen />
         </div>
-        <div style={{ marginTop: 10 }}>
-          O, <strong>{isuse} </strong>
-          {apostolskoUvod}
-        </div>
+        {trenutnaKrunica !== 'gertruda' && (
+          <div style={{ marginTop: 10 }}>
+            O, <strong>{isuse} </strong>
+            {apostolskoUvod}
+          </div>
+        )}
         {trenutnaKrunica === 'rita' && (
           <div style={{ marginTop: 3, marginBottom: 3 }}>
             {

@@ -4,7 +4,8 @@
     "baseUrl": "src",
     "paths": {
       "img/*": ["./src/img/*"]
-    }
+    },
+    "ignoreDeprecations": "6.0"
   },
   "include": ["src/**/*"]
 }

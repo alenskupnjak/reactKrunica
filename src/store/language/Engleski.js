@@ -1,19 +1,20 @@
 export const english = {
   id: 'en',
   jezik: 'English',
-  naslovna01: 'Hail Mary and Jesus!',
-  naslovna02: 'The Holy Rosary',
+  idJezik: 'En',
   krunice: [
     {
       value: 'gospa',
       label: 'The Holy Rosary',
+      pozdrav: 'Hail Mary and Jesus!',
       vjera: 'Jesus, which may increase our faith.',
       ufanje: 'Jesus, which may increase our hope.',
       ljubav: 'Jesus, which may increase our love.',
     },
     {
       value: 'rita',
-      label: 'Rosary of Saint Rita',
+      label: 'St. Rita Rosary',
+      pozdrav: 'Saint Rita, patron saint of impossible causes, pray for us.',
       vjera:
         'Jesus, who through the intercession of Saint Rita may our faith increase!',
       ufanje:
@@ -35,16 +36,58 @@ export const english = {
 
       otajstvo5:
         'Saint Rita, that bloody thorn which pierced your forehead became for you a heavenly source that eased your pain and a reward for the patience you so often showed in the hardships of your life, especially in the hastiness and anger of your husband. Help me also, that I may have the necessary patience throughout my life.',
+      opis: 'She received a wound on her forehead that reminded her of Jesus Crown of Thorns. Immediately after her death, the faithful began to venerate her as a saint. She is the patron saint of the helpless and of hopeless causes.',
+    },
+    {
+      value: 'blazenogOca',
+      label: 'Prayer of the Blessed Father',
+      ref1: 'O Father, I place myself into your hands. Do with me whatever you will. Whatever you may do, I thank you.',
+      ref2: 'I am ready for everything, I accept everything, provided that your will is done in me and in all your creatures.',
+      ref3: 'I desire nothing else, Father. I entrust my soul to you; I give it to you with all the love I have, because I love you',
+      ref4: 'and I feel the need to give myself to you, to surrender myself into your hands without reserve, without measure, with boundless trust, because you are my Father.',
+    },
+    {
+      value: 'gertruda',
+      label: 'St. Gertrude Rosary',
+      pozdrav: 'Saint Gertrude, pray for us.',
+      vjera: 'Jesus.',
+      ufanje: 'Jesus.',
+      ljubav: 'Jesus.',
+      vjecniOce:
+        'Eternal Father, I offer You the most precious Blood of Your divine Son Jesus Christ, together with all the Holy Masses celebrated today throughout the world, for the souls in purgatory, for sinners in the Church, for sinners in my home and in my family, and for all unborn children.',
+      presvetoSrceIsusovo:
+        'Most Sacred Heart of Jesus, open the hearts and minds of sinners to the truth and the light of God. Immaculate Heart of Mary, pray for the conversion of sinners and for the whole world.',
+      opisObecanjaIsusa:
+        'Jesus promised Saint Gertrude that every time this prayer is recited—even if it is prayed multiple times a day—He would free one thousand souls from purgatory. In this chaplet, the prayer is said fifty times. If this chaplet is prayed only once, Jesus will free 50,000 souls from purgatory.Saint Gertrude prayed much for the poor souls in purgatory. Through Masses, penance, and good works, she shortened the sufferings of many souls in purgatory and opened the gates of Heaven for them. When a priest would raise the Host during Holy Mass, she would pray: “Lord, Holy Father, I offer You the sacred Host for all those who are on earth, in purgatory, and in Heaven.” At that moment, she would see many souls being delivered from the torments of purgatory and passing into Heaven.',
+    },
+    {
+      value: 'bozijeMilosrde',
+      label: 'Chaplet of Divine Mercy',
+      pozdrav: 'Jesus, I trust in You!',
+      vjera: 'Jesus.',
+      vjecniOce:
+        'Eternal Father, I offer You the Body and Blood, Soul and Divinity of Your dearly beloved Son, our Lord Jesus Christ, in atonement for our sins and those of the whole world.',
+      pregorkaMuka:
+        'For the sake of His sorrowful Passion, have mercy on us and on the whole world.',
+      krajKrunice:
+        'Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on the whole world.',
+      zakljucnaMolitvaKrvi:
+        'O Blood and Water, which gushed forth from the Heart of Jesus as a fountain of mercy for us, I trust in You!',
+      zakljucnaMolitvaMarijo: 'Mary, Mother of Mercy, pray for us!',
+      zakljucnaMolitvaIsuse: 'Jesus, I trust in You!',
+      zakljucnaMolitvaGospodine:
+        'Have mercy on us and on the whole world, O Lord',
+      opis: 'The Chaplet of Divine Mercy is a Catholic prayer and devotion centered on God’s mercy and compassion for all people. Its text originates from the spiritual experiences of Saint Faustina Kowalska, a Polish nun who lived in the 20th century.',
     },
   ],
   daniTjedan: [
-    { value: 'pon', label: 'Monday' },
-    { value: 'uto', label: 'Tuesday' },
-    { value: 'sri', label: 'Wednesday' },
-    { value: 'cet', label: 'Thursday' },
-    { value: 'pet', label: 'Friday' },
-    { value: 'sub', label: 'Saturday' },
-    { value: 'ned', label: 'Sunday' },
+    { value: 'pon', label: 'Mon' },
+    { value: 'uto', label: 'Tue' },
+    { value: 'sri', label: 'Wed' },
+    { value: 'cet', label: 'Thu' },
+    { value: 'pet', label: 'Fri' },
+    { value: 'sub', label: 'Sat' },
+    { value: 'ned', label: 'Sun' },
   ],
   otajstvoSvjetla: 'The Luminous Mysteries',
   otajstvoZalosno: 'The Sorrowful Mysteries',
@@ -175,4 +218,168 @@ export const english = {
     '- during the Christmas season (from Christmas Eve until the Feast of the Baptism of the Lord), the Joyful Mysteries and the Mysteries of Light)',
   krunicaKrozUskrs:
     '- during the Easter season (from the Easter Vigil on Holy Saturday until the Solemnity of Pentecost), the Glorious Mysteries and the Mysteries of Light',
+  litanijeBozanskogMilosrdja: [
+    { tekst: 'Lord, have mercy.', odgovor: '' },
+    { tekst: 'Christ, have mercy.', odgovor: '' },
+    { tekst: 'Lord, have mercy.', odgovor: '' },
+    { tekst: 'Christ, hear us.', odgovor: '' },
+    { tekst: 'Christ, graciously hear us.', odgovor: '' },
+    { tekst: 'God the Father of Heaven, have mercy on us.', odgovor: '' },
+    {
+      tekst: 'God the Son, Redeemer of the world, have mercy on us.',
+      odgovor: '',
+    },
+    { tekst: 'God the Holy Spirit, have mercy on us.', odgovor: '' },
+    { tekst: 'Holy Trinity, one God, have mercy on us.', odgovor: '' },
+
+    {
+      tekst: 'Divine Mercy, unfathomable mystery of the Most Holy Trinity,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, expression of His greatest power,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, revealed in the creation of the heavenly spirits,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, which called us forth from nothingness into existence,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, embracing the whole universe,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, granting us immortal life,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, shielding us from the punishments we have deserved,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, delivering us from the misery of sin,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, granting us justification through the Word made Flesh,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, pouring forth upon us from the wounds of Christ,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, flowing for us from the Most Sacred Heart of Jesus,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, giving us the Blessed Virgin as the Mother of Mercy,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, revealed in the founding of the Church embracing the whole world,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, revealed in the institution and administration of the Holy Sacraments,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, limitless in the Sacrament of Baptism and Penance,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst:
+        'Divine Mercy, immeasurable in the Sacrament of the Eucharist and the Priesthood,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, calling us to the holy faith,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, in the conversion of sinners,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, sanctifying the righteous,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, perfecting the saints,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, source of relief for the sick and suffering,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, comfort and treasure of all the brokenhearted,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, hope of those in despair,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, accompanying all people always and everywhere,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, filling us with Your graces,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, peace of the dying,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, protecting us from the fires of hell,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, easing the sufferings of the souls in Purgatory,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, delight and boundless joy of all the saints,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, infinite in all the mysteries of faith,',
+      odgovor: 'I trust in You!',
+    },
+    {
+      tekst: 'Divine Mercy, inexhaustible source of miracles,',
+      odgovor: 'I trust in You!',
+    },
+
+    {
+      tekst:
+        'The Lord is gracious and merciful, slow to anger and abounding in steadfast love.',
+      odgovor: '',
+    },
+    {
+      tekst: 'Therefore I will sing forever of the mercies of the Lord.',
+      odgovor: '',
+    },
+
+    {
+      title: 'Let us pray:',
+      tekst:
+        'O Eternal God, in whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase Your mercy in us, so that in difficult moments we might not despair nor become discouraged, but with great confidence submit ourselves to Your holy will, which is Love and Mercy itself. Through our Lord Jesus Christ, King of Mercy, who with You and the Holy Spirit shows us mercy forever and ever. Amen.',
+      odgovor: '',
+    },
+  ],
 };

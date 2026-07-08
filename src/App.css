@@ -12,18 +12,45 @@ body {
 }
 
 .text-srednji {
+  text-align: left;
   font-size: 1rem;
   padding: 0.3rem;
   color: #263238 !important;
+}
+
+.text-srednji .dan {
+  min-width: 40px;
+  display: inline-block;
+}
+
+/* Margin around the hyphen separator */
+.text-srednji .crtica {
+  margin-right: 0.3rem;
+}
+
+.text-srednji .otajstvo {
+  flex: 1;
 }
 
 .text-srednji-opis {
   display: block;
   width: 100%;
   text-align: justify;
-  font-size: 1rem;
-  padding: 0.3rem;
+  font-size: 0.8rem;
+  padding: 0.1rem;
   color: #263238 !important;
+}
+
+.dan {
+  text-align: left;
+}
+
+.crtica {
+  text-align: left;
+}
+
+.otajstvo {
+  text-align: left;
 }
 
 /* Mobile - aktivira se na sve manje od 768 px*/
@@ -31,14 +58,6 @@ body {
   .uljepsaj_sliku {
     display: none;
   }
-
-  /* .row .col-1-of-2 {
-    width: 100%;
-  } */
-
-  /* .col-1-of-2 {
-    width: 100%;
-  } */
 
   .card__picture {
     width: 100%;
@@ -56,8 +75,4 @@ body {
     top: 5px;
     transform: translateX(-50%);
   }
-
-  /* .row .col-2-of-4 {
-    width: 100%;
-  } */
 }

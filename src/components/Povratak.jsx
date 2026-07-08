@@ -3,12 +3,12 @@ import { storeKrunica } from '../store/KrunicaStore';
 import RestartAltIcon from '@mui/icons-material/RestartAlt';
 import { Tooltip, IconButton } from '@mui/material';
 
-function Povratak() {
-  const { zrno, povratakNaPocetak } = storeKrunica;
-  if (zrno !== 61) return null;
+function Povratak({ povratak }) {
+  const { zrno, povratakNaPocetak, trenutnaKrunica } = storeKrunica;
+  if (zrno !== povratak) return null;
 
   return (
-    <Tooltip title="Povratak na početak Krunice">
+    <Tooltip title="Povratak na početak Krunice" className="povratak">
       <IconButton
         onClick={() => {
           povratakNaPocetak();

@@ -7,6 +7,7 @@ import ZdravoMarijaKraj from './ZdravoMarijaKraj';
 import SlavaOcu from './SlavaOcu';
 import Amen from './Amen';
 import OmojIsuse from './OmojIsuse';
+import { getColor } from '../store/boje';
 
 const useStyles = makeStyles((theme) => ({
   opisMolitve: {
@@ -20,21 +21,31 @@ const useStyles = makeStyles((theme) => ({
       fontSize: '2rem',
     },
   },
-  zeleno: {
+  gospa: {
     marginTop: '0.5rem',
     margin: ' auto',
     fontSize: '1.6rem',
-    color: '#1b921b;',
+    color: getColor(2),
     [theme.breakpoints.up('sm')]: {
       color: '#093145',
       fontSize: '2rem',
     },
   },
-  roza: {
+  rita: {
     marginTop: '0.5rem',
     margin: ' auto',
     fontSize: '1.6rem',
-    color: '#924b1b',
+    color: getColor(1),
+    [theme.breakpoints.up('sm')]: {
+      color: '#093145',
+      fontSize: '2rem',
+    },
+  },
+  gertruda: {
+    marginTop: '0.5rem',
+    margin: ' auto',
+    fontSize: '1.6rem',
+    color: getColor(0),
     [theme.breakpoints.up('sm')]: {
       color: '#093145',
       fontSize: '2rem',
@@ -46,115 +57,149 @@ function ZrnoDeset() {
   const classes = useStyles();
   const { aktivnaZemlja, zrno, aktivnoOtajstvo, trenutnaKrunica } =
     storeKrunica;
+  const { krunice } = aktivnaZemlja;
+
+  console.log('zrno=', zrno, 'trenutnaKrunica=', trenutnaKrunica);
 
   return (
     <Fragment>
       <div className={classes.opisMolitve}>
-        <ZdravoMarijaPocetak />
+        {trenutnaKrunica !== 'gertruda' && <ZdravoMarijaPocetak />}
         <div
           className={
-            trenutnaKrunica === 'gospa' ? classes.zeleno : classes.roza
+            trenutnaKrunica === 'gospa'
+              ? classes.gospa
+              : trenutnaKrunica === 'gertruda'
+                ? classes.gertruda
+                : classes.rita
           }
         >
           {zrno === 16 &&
             trenutnaKrunica === 'rita' &&
             aktivnaZemlja.prvaDeseticaRita}
-          {aktivnoOtajstvo === 'otajstvoZalosno' &&
+          {zrno === 16 &&
+            trenutnaKrunica === 'gertruda' &&
+            krunice.find((k) => k.value === trenutnaKrunica)
+              ?.presvetoSrceIsusovo}
+          {zrno === 16 &&
+            aktivnoOtajstvo === 'otajstvoZalosno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 16 &&
             aktivnaZemlja.prvaDeseticaZalosna}
-          {aktivnoOtajstvo === 'otajstvoSlavno' &&
+          {zrno === 16 &&
+            aktivnoOtajstvo === 'otajstvoSlavno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 16 &&
             aktivnaZemlja.prvaDeseticaSlavna}
-          {aktivnoOtajstvo === 'otajstvoRadosna' &&
+          {zrno === 16 &&
+            aktivnoOtajstvo === 'otajstvoRadosna' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 16 &&
             aktivnaZemlja.prvaDeseticaRadosna}
-          {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+          {zrno === 16 &&
+            aktivnoOtajstvo === 'otajstvoSvjetla' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 16 &&
             aktivnaZemlja.prvaDeseticaSvjetla}
           {zrno === 27 &&
             trenutnaKrunica === 'rita' &&
             aktivnaZemlja.drugaDeseticaRita}
-          {aktivnoOtajstvo === 'otajstvoZalosno' &&
+          {zrno === 27 &&
+            trenutnaKrunica === 'gertruda' &&
+            krunice.find((k) => k.value === trenutnaKrunica)
+              ?.presvetoSrceIsusovo}
+          {zrno === 27 &&
+            aktivnoOtajstvo === 'otajstvoZalosno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 27 &&
             aktivnaZemlja.drugaDeseticaZalosna}
-          {aktivnoOtajstvo === 'otajstvoSlavno' &&
+          {zrno === 27 &&
+            aktivnoOtajstvo === 'otajstvoSlavno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 27 &&
             aktivnaZemlja.drugaDeseticaSlavna}
-          {aktivnoOtajstvo === 'otajstvoRadosna' &&
+          {zrno === 27 &&
+            aktivnoOtajstvo === 'otajstvoRadosna' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 27 &&
             aktivnaZemlja.drugaDeseticaRadosna}
-          {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+          {zrno === 27 &&
+            aktivnoOtajstvo === 'otajstvoSvjetla' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 27 &&
             aktivnaZemlja.drugaDeseticaSvjetla}
           {zrno === 38 &&
             trenutnaKrunica === 'rita' &&
             aktivnaZemlja.trecaDeseticaRita}
-          {aktivnoOtajstvo === 'otajstvoZalosno' &&
+          {zrno === 38 &&
+            trenutnaKrunica === 'gertruda' &&
+            krunice.find((k) => k.value === trenutnaKrunica)
+              ?.presvetoSrceIsusovo}
+          {zrno === 38 &&
+            aktivnoOtajstvo === 'otajstvoZalosno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 38 &&
             aktivnaZemlja.trecaDeseticaZalosna}
-          {aktivnoOtajstvo === 'otajstvoSlavno' &&
+          {zrno === 38 &&
+            aktivnoOtajstvo === 'otajstvoSlavno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 38 &&
             aktivnaZemlja.trecaDeseticaSlavna}
-          {aktivnoOtajstvo === 'otajstvoRadosna' &&
-            zrno === 38 &&
-            aktivnaZemlja.trecaDeseticaRadosna}
-          {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+          {zrno === 38 &&
+            aktivnoOtajstvo === 'otajstvoRadosna' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 38 &&
+            aktivnaZemlja.trecaDeseticaRadosna}
+          {zrno === 38 &&
+            aktivnoOtajstvo === 'otajstvoSvjetla' &&
+            trenutnaKrunica === 'gospa' &&
             aktivnaZemlja.trecaDeseticaSvjetla}
           {zrno === 49 &&
             trenutnaKrunica === 'rita' &&
             aktivnaZemlja.cetvrtaDeseticaRita}
-          {aktivnoOtajstvo === 'otajstvoZalosno' &&
+          {zrno === 49 &&
+            trenutnaKrunica === 'gertruda' &&
+            krunice.find((k) => k.value === trenutnaKrunica)
+              ?.presvetoSrceIsusovo}
+          {zrno === 49 &&
+            aktivnoOtajstvo === 'otajstvoZalosno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 49 &&
             aktivnaZemlja.cetvrtaDeseticaZalosna}
-          {aktivnoOtajstvo === 'otajstvoSlavno' &&
+          {zrno === 49 &&
+            aktivnoOtajstvo === 'otajstvoSlavno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 49 &&
             aktivnaZemlja.cetvrtaDeseticaSlavna}
-          {aktivnoOtajstvo === 'otajstvoRadosna' &&
+          {zrno === 49 &&
+            aktivnoOtajstvo === 'otajstvoRadosna' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 49 &&
             aktivnaZemlja.cetvrtaDeseticaRadosna}
-          {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+          {zrno === 49 &&
+            aktivnoOtajstvo === 'otajstvoSvjetla' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 49 &&
             aktivnaZemlja.cetvrtaDeseticaSvjetla}
           {zrno === 60 &&
             trenutnaKrunica === 'rita' &&
             aktivnaZemlja.petaDeseticaRita}
-          {aktivnoOtajstvo === 'otajstvoZalosno' &&
+          {zrno === 60 &&
+            trenutnaKrunica === 'gertruda' &&
+            krunice.find((k) => k.value === trenutnaKrunica)
+              ?.presvetoSrceIsusovo}
+          {zrno === 60 &&
+            aktivnoOtajstvo === 'otajstvoZalosno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 60 &&
             aktivnaZemlja.petaDeseticaZalosna}
-          {aktivnoOtajstvo === 'otajstvoSlavno' &&
+          {zrno === 60 &&
+            aktivnoOtajstvo === 'otajstvoSlavno' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 60 &&
             aktivnaZemlja.petaDeseticaSlavna}
-          {aktivnoOtajstvo === 'otajstvoRadosna' &&
+          {zrno === 60 &&
+            aktivnoOtajstvo === 'otajstvoRadosna' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 60 &&
             aktivnaZemlja.petaDeseticaRadosna}
-          {aktivnoOtajstvo === 'otajstvoSvjetla' &&
+          {zrno === 60 &&
+            aktivnoOtajstvo === 'otajstvoSvjetla' &&
             trenutnaKrunica === 'gospa' &&
-            zrno === 60 &&
             aktivnaZemlja.petaDeseticaSvjetla}
         </div>
-        <ZdravoMarijaKraj />
-        <Amen />
+        {trenutnaKrunica !== 'gertruda' && <ZdravoMarijaKraj />}
+        {trenutnaKrunica !== 'gertruda' && <Amen />}
         <SlavaOcu />
-        <OmojIsuse />
+        {zrno === 60 && trenutnaKrunica === 'gertruda' && (
+          <div>
+            <div>{aktivnaZemlja.uImeOcaSina}</div>
+            <Amen />
+          </div>
+        )}
+        {trenutnaKrunica !== 'gertruda' && <OmojIsuse />}
       </div>
     </Fragment>
   );

@@ -79,7 +79,9 @@ function Navigacija() {
       }
       <div className={classes.nivo}>
         {zrno !== 61 &&
-          (zrno === 60 && trenutnaKrunica === 'rita' ? null : (
+          (zrno === 60 &&
+          (trenutnaKrunica === 'rita' ||
+            trenutnaKrunica === 'bozijeMilosrde') ? null : (
             <div>
               <Avatar
                 src={papinskiGrb}

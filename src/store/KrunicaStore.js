@@ -15,6 +15,7 @@ class KrunicaStore {
       getlistaKrunica: computed,
       nazivdanTjedan: observable,
       getnazivdanTjedan: computed,
+      dodajListaKrunica: action,
       prijevodOtajstva: action,
       prijevodOtajstvatext: observable,
       zrno: observable,
@@ -53,6 +54,7 @@ class KrunicaStore {
         return data.jezik === this.trenutniJezik;
       }),
     );
+    // console.log('podaciZemlje', podaciZemlje);
     this.initPodataka(podaciZemlje);
     this.promjeniNazivTjedna(podaciZemlje);
     return podaciZemlje;
@@ -166,11 +168,17 @@ class KrunicaStore {
   // action promjeni listu krunica
   promjeniAktivnuKrunicu = (data) => {
     this.trenutnaKrunica = data;
+    this.zrno = -1;
   };
 
   // action promjeni listu krunica
   promjeniListaKrunica = () => {
     this.listaKrunica.replace([]);
+  };
+
+  // action dodaj listu krunica
+  dodajListaKrunica = (element) => {
+    this.listaKrunica.push(element);
   };
 
   promjeniaktivnoOtajstvo = (otajstvo) => {
@@ -179,7 +187,7 @@ class KrunicaStore {
 
   postaviListuJezika = () => {
     this.listaJezika = getListaZemalja().map((data) => {
-      return { label: data.jezik, value: data.jezik };
+      return { label: data.idJezik, value: data.jezik };
     });
   };
 
@@ -188,7 +196,7 @@ class KrunicaStore {
     getListaZemalja().map((data) => {
       if (data.jezik === this.trenutniJezik) {
         for (let element of data.krunice) {
-          this.listaKrunica.push(element);
+          this.dodajListaKrunica(element);
         }
       }
       return null;
@@ -215,7 +223,7 @@ class KrunicaStore {
     return podatak;
   }
 
-  // mijenja zrno naprijed
+  // mijenja zrno unaprijed
   naprijed = () => {
     if (this.zrno === 61) {
       return;

@@ -1,15 +1,17 @@
 import { Fragment } from 'react';
-import Grid from '@mui/material/Grid';
 import { observer } from 'mobx-react';
+import Grid from '@mui/material/Grid';
+import { makeStyles } from '@mui/styles';
 
 import './App.css';
 import './Okretanje.css';
 import './Pulsiranje.css';
-import { makeStyles } from '@mui/styles';
 import Krunica from './components/Krunica';
+import KrunicaBozanskogMilosrda from './components/KrunicaBozanskogMilosrda';
 import Menu from './components/Menu';
 import Navigacija from './components/Navigacija';
 import Povratak from './components/Povratak';
+import MolitvaBlazenogOca from 'components/MolitvaBlazenogOca';
 import { storeKrunica } from './store/KrunicaStore';
 
 const useStyles = makeStyles((theme) => ({
@@ -37,25 +39,46 @@ function App() {
     storeKrunica;
   const { krunice } = aktivnaZemlja;
   const nePrikazi = [-1, 0, 16, 27, 38, 49, 60].includes(zrno);
+  const prikaziMolitvu = ['blazenogOca'].includes(trenutnaKrunica);
+  // console.log('trenutnaKrunica', trenutnaKrunica);
 
   return (
     <Fragment>
       <Grid item xs={12} sm alignItems="center" className={classes.container}>
         <Menu />
-        <Krunica />
-        <Povratak />
-        <Navigacija />
-        {!nePrikazi && trenutnaKrunica === 'gospa' && (
-          <div className={classes.zaglavlje}>
-            <span>{prijevodOtajstvatext} †</span>
-          </div>
-        )}
-        {!nePrikazi && trenutnaKrunica === 'rita' && (
-          <div className={classes.zaglavlje}>
-            <span>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.label} †
-            </span>
-          </div>
+        {trenutnaKrunica === 'blazenogOca' && <MolitvaBlazenogOca />}
+        {!prikaziMolitvu && (
+          <Fragment>
+            {(trenutnaKrunica === 'gospa' ||
+              trenutnaKrunica === 'rita' ||
+              trenutnaKrunica === 'gertruda') && <Krunica />}
+            {trenutnaKrunica === 'bozijeMilosrde' && (
+              <KrunicaBozanskogMilosrda />
+            )}
+
+            <Povratak
+              povratak={
+                trenutnaKrunica === 'bozijeMilosrde'
+                  ? 60
+                  : trenutnaKrunica === 'rita'
+                    ? 60
+                    : 61
+              }
+            />
+            <Navigacija />
+            {!nePrikazi && trenutnaKrunica === 'gospa' && (
+              <div className={classes.zaglavlje}>
+                <span>{prijevodOtajstvatext} †</span>
+              </div>
+            )}
+            {!nePrikazi && trenutnaKrunica === 'rita' && (
+              <div className={classes.zaglavlje}>
+                <span>
+                  {krunice.find((k) => k.value === trenutnaKrunica)?.label} †
+                </span>
+              </div>
+            )}
+          </Fragment>
         )}
       </Grid>
     </Fragment>

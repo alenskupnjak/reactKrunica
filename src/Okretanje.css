@@ -27,7 +27,7 @@
   text-align: right;
   color: #fff;
   position: absolute;
-  top: 22rem;
+  top: 400px;
   right: 2rem;
 }
 
@@ -41,10 +41,6 @@
     rgba(41, 152, 255, 0.7),
     rgba(236, 236, 236, 0.7)
   );
-}
-
-.card__details {
-  padding: 2rem;
 }
 
 .card__side--back-1 {
@@ -71,10 +67,10 @@
 }
 
 /* Slika djevice marije */
-.card__picture--1 {
+.card__picture--gospa {
   z-index: 100;
   background-image:
-    linear-gradient(to right bottom, #ffb900, #2b1f19),
+    linear-gradient(to right bottom, #0b961e, #2b1f19),
     url(./slike/gospaBistricka.jpg);
 }
 
@@ -82,7 +78,24 @@
 .card__picture--rita {
   z-index: 100;
   background-image:
-    linear-gradient(to right bottom, #ffb900, #2b1f19), url(./slike/rita.png);
+    /* linear-gradient(to right bottom, #ffb900, #2b1f19), url(./slike/rita.png); */
+    linear-gradient(to right bottom, #a8f5eb, #2b1f19), url(./slike/rita.png);
+}
+
+/* Slika svete Gertuda */
+.card__picture--gertrude {
+  z-index: 100;
+  background-image:
+    linear-gradient(to right bottom, #0066ff, #2b1f19),
+    url(./slike/gertruda.png);
+}
+
+/* Slika djevice marije */
+.card__picture--bozanskoMilosrde {
+  z-index: 100;
+  background-image:
+    linear-gradient(to right bottom, #000000, #331709),
+    url(./slike/bozanskoMilosrde.png);
 }
 
 .card__heading-span--2 {
@@ -91,6 +104,10 @@
     rgba(255, 185, 0, 0.7),
     rgba(85, 197, 122, 0.7)
   );
+}
+
+.card__details {
+  padding: 2rem;
 }
 
 .card__details ul {
@@ -110,8 +127,29 @@
   color: #a8a846;
 }
 
+.card__details__bozansko {
+  padding: 2rem;
+}
+
+.card__details__bozansko ul {
+  list-style: none;
+  width: 80%;
+  margin: 0 auto 0;
+}
+
+.card__details__bozansko ul li {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 1rem;
+  color: #f1f1ee;
+}
+
 .card__details ul li:not(:last-child) {
-  border-bottom: 1px solid #ffb900;
+  border-bottom: 10px solid #ffb900;
 }
 
 /* //straznja strana karte */

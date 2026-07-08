@@ -18,12 +18,28 @@ const useStyles = makeStyles((theme) => ({
       fontSize: '2rem',
     },
   },
+  popuniProstor: {
+    marginTop: '2rem',
+  },
 }));
 
 function ZrnoText() {
   const classes = useStyles();
   const { aktivnaZemlja, zrno, prijevodOtajstvatext, trenutnaKrunica } =
     storeKrunica;
+  // console.log('01trenutnaKrunica=', trenutnaKrunica, zrno);
+
+  if (trenutnaKrunica === 'gertruda' && zrno === 61) return null;
+  if (trenutnaKrunica === 'bozijeMilosrde')
+    return (
+      <React.Fragment>
+        {zrno === -1 ? (
+          <div className={classes.opisMolitve}></div>
+        ) : (
+          <div className={classes.popuniProstor}></div>
+        )}
+      </React.Fragment>
+    );
 
   return (
     <React.Fragment>

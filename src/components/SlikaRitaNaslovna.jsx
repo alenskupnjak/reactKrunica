@@ -3,11 +3,8 @@ import { storeKrunica } from '../store/KrunicaStore';
 
 function SlikaRitaNaslovna() {
   const { aktivnaZemlja, trenutnaKrunica } = storeKrunica;
-
   const { krunice } = aktivnaZemlja;
 
-  // console.log(krunice);
-  // console.log(aktivnaZemlja);
   // console.log(krunice);
 
   return (
@@ -19,15 +16,16 @@ function SlikaRitaNaslovna() {
             {krunice.find((k) => k.value === trenutnaKrunica)?.label}
           </span>
         </h4>
-        {/* <div className="card__details">
+        <div className="card__details">
           <ul>
-            <li>{naslovna01}</li>
+            <li>{krunice.find((k) => k.value === trenutnaKrunica)?.pozdrav}</li>
           </ul>
-        </div> */}
+        </div>
       </div>
 
       <div className="card__side card__side--back card__side--back-1 ">
         <div className="card__cta">
+          <div>{krunice.find((k) => k.value === trenutnaKrunica)?.opis}</div>
           <div className="autor">alenskupnjak@yahoo.com</div>
           <div className="git">
             https://github.com/alenskupnjak/reactKrunica

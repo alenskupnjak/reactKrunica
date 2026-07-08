@@ -73,6 +73,7 @@ import ZrnoDeset from './ZrnoDeset';
 import KrajKrunice from './KrajKrunice';
 import SlikaGospeNaslovna from './SlikaGospeNaslovna';
 import SlikaRitaNaslovna from './SlikaRitaNaslovna';
+import SlikaGertrudaNaslovna from './SlikaGertrudaNaslovna';
 import ZrnoText from './ZrnoText';
 
 const useStyles = makeStyles((theme) => ({
@@ -149,7 +150,6 @@ function Krunica() {
   const { zrno, trenutnaKrunica } = storeKrunica;
   var sirina = window.innerWidth;
   var visina = window.innerHeight * 0.8;
-  // console.log('zrno=', zrno);
 
   return (
     <div className={classes.slikaKrunice}>
@@ -158,6 +158,8 @@ function Krunica() {
         {zrno === -1 &&
           (trenutnaKrunica === 'gospa' ? (
             <SlikaGospeNaslovna />
+          ) : trenutnaKrunica === 'gertruda' ? (
+            <SlikaGertrudaNaslovna />
           ) : (
             <SlikaRitaNaslovna />
           ))}
@@ -222,7 +224,7 @@ function Krunica() {
         {zrno === 58 && <Zrno />}
         {zrno === 59 && <Zrno />}
         {zrno === 60 && <ZrnoDeset />}
-        {zrno === 61 && <KrajKrunice />}
+        {trenutnaKrunica !== 'gertruda' && zrno === 61 && <KrajKrunice />}
       </Container>
       <Container>
         <div className={classes.sliBaza}>
