@@ -25,7 +25,7 @@ function KrajKrunice() {
   return (
     <React.Fragment>
       <div className={classes.opisMolitve}>
-        <div className="slomiLiniju">{aktivnaZemlja.zdravoKraljice}</div>
+        <div>{aktivnaZemlja.zdravoKraljice}</div>
         <div>{aktivnaZemlja.uImeOcaSina}</div>
         <Amen />
       </div>

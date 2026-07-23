@@ -73,10 +73,6 @@ import ZrnoText from './ZrnoText';
 import Amen from './Amen';
 
 const useStyles = makeStyles((theme) => ({
-  zaglavlje: {
-    display: 'flex',
-    justifyContent: 'space-between',
-  },
   opisZrnaKrunica: {
     display: 'flex',
     fontSize: '2rem',
@@ -115,7 +111,7 @@ const useStyles = makeStyles((theme) => ({
     marginTop: '1rem',
   },
   opisLitanije: {
-    fontSize: '1rem',
+    fontSize: '1.4rem',
     textAlign: 'left',
     listStyle: 'none',
     // fontStyle: 'italic',
@@ -145,10 +141,6 @@ const useStyles = makeStyles((theme) => ({
     },
     opisZrnaKrunica: {
       padding: '3rem',
-    },
-    zaglavlje: {
-      width: '60%',
-      margin: 'auto',
     },
   },
 }));
@@ -187,6 +179,7 @@ function KrunicaBozanskogMilosrda() {
           </div>
         )}
         {zrnoKorigirano === 3 && <ZdravoMarijaKraj />}
+        {zrnoKorigirano === 3 && <Amen />}
         {zrnoKorigirano === 4 && (
           <div className={classes.opisIsus}>{apostolskoVjerovanje}</div>
         )}
@@ -273,6 +266,9 @@ function KrunicaBozanskogMilosrda() {
                 ?.zakljucnaMolitvaGospodine
             }
           </div>
+        )}
+        {zrnoKorigirano === 62 && (
+          <div>{krunice.find((k) => k.value === trenutnaKrunica)?.zaziv}</div>
         )}
         {zrnoKorigirano === 62 && (
           <div>

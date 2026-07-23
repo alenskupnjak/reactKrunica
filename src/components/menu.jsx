@@ -45,7 +45,6 @@ export default observer(function Menu() {
   const { krunice } = aktivnaZemlja;
 
   // Tab vrijednost u Browseru
-
   document.title = krunice.find((k) => k.value === trenutnaKrunica)?.label;
   // console.log('Menu', getlistaKrunica);
 
@@ -103,11 +102,7 @@ export default observer(function Menu() {
           ))}
         </TextField>
         <TextField
-          disabled={
-            trenutnaKrunica === 'rita' ||
-            trenutnaKrunica === 'gertruda' ||
-            trenutnaKrunica === 'bozijeMilosrde'
-          }
+          disabled={trenutnaKrunica !== 'gospa'}
           sx={{
             width: 135,
             '& .MuiSelect-select': {

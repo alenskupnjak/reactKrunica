@@ -59,7 +59,7 @@ function ZrnoDeset() {
     storeKrunica;
   const { krunice } = aktivnaZemlja;
 
-  console.log('zrno=', zrno, 'trenutnaKrunica=', trenutnaKrunica);
+  // console.log('zrno=', zrno, 'trenutnaKrunica=', trenutnaKrunica);
 
   return (
     <Fragment>

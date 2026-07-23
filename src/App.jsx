@@ -13,6 +13,8 @@ import Navigacija from './components/Navigacija';
 import Povratak from './components/Povratak';
 import MolitvaBlazenogOca from 'components/MolitvaBlazenogOca';
 import { storeKrunica } from './store/KrunicaStore';
+import MolitvaOsobnogPredanja from 'components/MolitvaOsobnogPredanja';
+import KrunicaPobjede from 'components/KrunicaPobjede';
 
 const useStyles = makeStyles((theme) => ({
   container: {
@@ -39,7 +41,9 @@ function App() {
     storeKrunica;
   const { krunice } = aktivnaZemlja;
   const nePrikazi = [-1, 0, 16, 27, 38, 49, 60].includes(zrno);
-  const prikaziMolitvu = ['blazenogOca'].includes(trenutnaKrunica);
+  const prikaziNavigaciju = ['blazenogOca', 'osobnaPredanje'].includes(
+    trenutnaKrunica,
+  );
   // console.log('trenutnaKrunica', trenutnaKrunica);
 
   return (
@@ -47,22 +51,23 @@ function App() {
       <Grid item xs={12} sm alignItems="center" className={classes.container}>
         <Menu />
         {trenutnaKrunica === 'blazenogOca' && <MolitvaBlazenogOca />}
-        {!prikaziMolitvu && (
+        {trenutnaKrunica === 'osobnaPredanje' && <MolitvaOsobnogPredanja />}
+        {trenutnaKrunica === 'bozijeMilosrde' && <KrunicaBozanskogMilosrda />}
+        {trenutnaKrunica === 'pobjede' && <KrunicaPobjede />}
+        {trenutnaKrunica === 'gospa' && <Krunica />}
+        {trenutnaKrunica === 'rita' && <Krunica />}
+        {trenutnaKrunica === 'gertruda' && <Krunica />}
+        {!prikaziNavigaciju && (
           <Fragment>
-            {(trenutnaKrunica === 'gospa' ||
-              trenutnaKrunica === 'rita' ||
-              trenutnaKrunica === 'gertruda') && <Krunica />}
-            {trenutnaKrunica === 'bozijeMilosrde' && (
-              <KrunicaBozanskogMilosrda />
-            )}
-
             <Povratak
               povratak={
-                trenutnaKrunica === 'bozijeMilosrde'
-                  ? 60
-                  : trenutnaKrunica === 'rita'
+                trenutnaKrunica === 'pobjede'
+                  ? 59
+                  : trenutnaKrunica === 'bozijeMilosrde'
                     ? 60
-                    : 61
+                    : trenutnaKrunica === 'rita'
+                      ? 60
+                      : 61
               }
             />
             <Navigacija />

@@ -77,10 +77,6 @@ import SlikaGertrudaNaslovna from './SlikaGertrudaNaslovna';
 import ZrnoText from './ZrnoText';
 
 const useStyles = makeStyles((theme) => ({
-  zaglavlje: {
-    display: 'flex',
-    justifyContent: 'space-between',
-  },
   opisZrnaKrunica: {
     display: 'flex',
     fontSize: '2rem',
@@ -104,9 +100,6 @@ const useStyles = makeStyles((theme) => ({
     top: '-15px',
     left: '0',
     opacity: '0.05',
-  },
-  slomiLiniju: {
-    whiteSpace: 'pre-line',
   },
   opisZrnaDesetice: {
     fontSize: '1.2rem',
@@ -137,10 +130,6 @@ const useStyles = makeStyles((theme) => ({
     },
     opisZrnaKrunica: {
       padding: '3rem',
-    },
-    zaglavlje: {
-      width: '60%',
-      margin: 'auto',
     },
   },
 }));

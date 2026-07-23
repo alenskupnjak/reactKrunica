@@ -98,6 +98,12 @@
     url(./slike/bozanskoMilosrde.png);
 }
 
+.card__picture--pobjede {
+  z-index: 100;
+  background-image:
+    linear-gradient(to right bottom, #000000, #331709), url(./slike/pobjede.png);
+}
+
 .card__heading-span--2 {
   background-image: linear-gradient(
     to right bottom,

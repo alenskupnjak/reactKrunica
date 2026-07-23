@@ -4,7 +4,7 @@ import RestartAltIcon from '@mui/icons-material/RestartAlt';
 import { Tooltip, IconButton } from '@mui/material';
 
 function Povratak({ povratak }) {
-  const { zrno, povratakNaPocetak, trenutnaKrunica } = storeKrunica;
+  const { zrno, povratakNaPocetak } = storeKrunica;
   if (zrno !== povratak) return null;
 
   return (

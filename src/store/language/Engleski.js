@@ -78,6 +78,24 @@ export const english = {
       zakljucnaMolitvaGospodine:
         'Have mercy on us and on the whole world, O Lord',
       opis: 'The Chaplet of Divine Mercy is a Catholic prayer and devotion centered on God’s mercy and compassion for all people. Its text originates from the spiritual experiences of Saint Faustina Kowalska, a Polish nun who lived in the 20th century.',
+      zaziv: 'Invocations to Divine Mercy',
+    },
+    {
+      value: 'osobnaPredanje',
+      label: 'Personal Prayer of Surrender',
+    },
+    {
+      value: 'pobjede',
+      label: 'Rosary of Victory',
+      vjera: 'Jesus.',
+      vjecniOce:
+        'Eternal Father, we offer You the Most Precious Blood of Jesus Christ in atonement for our sins, for the consolation of the souls in purgatory, and for the needs of the Holy Church.',
+      pobjedniceZlihDuhova:
+        'Blood of Christ, conqueror of evil spirits – save us!',
+      jaganjcevaKrv:
+        'But they overcame him by the Blood of the Lamb and by the word of their testimony.',
+      hvaljen: 'Praised and glorified forever be Jesus,',
+      otkupioKrvlju: 'Who redeemed us with His Blood!',
     },
   ],
   daniTjedan: [
@@ -381,5 +399,122 @@ export const english = {
         'O Eternal God, in whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase Your mercy in us, so that in difficult moments we might not despair nor become discouraged, but with great confidence submit ourselves to Your holy will, which is Love and Mercy itself. Through our Lord Jesus Christ, King of Mercy, who with You and the Holy Spirit shows us mercy forever and ever. Amen.',
       odgovor: '',
     },
+  ],
+  molitvaPredanja: [
+    { tekst: 'Lord Jesus Christ,', odgovor: '' },
+    { tekst: 'I come before You just as I am.', odgovor: '' },
+    { tekst: 'I am sorry for my sins.', odgovor: '' },
+    { tekst: 'Please forgive me!', odgovor: '' },
+    { tekst: 'In Your name, I forgive all those who', odgovor: '' },
+    { tekst: 'have done something against me.', odgovor: '' },
+    { tekst: 'I renounce Satan and all his evil powers.', odgovor: '' },
+    { tekst: '', odgovor: '', odlomak: true },
+
+    { tekst: 'Lord Jesus Christ,', odgovor: '' },
+    { tekst: 'I completely surrender myself to You.', odgovor: '' },
+    { tekst: 'I completely place myself into Your hands,', odgovor: '' },
+    { tekst: 'into Your holy and merciful will.', odgovor: '' },
+    { tekst: 'I surrender myself out of love and', odgovor: '' },
+    {
+      tekst:
+        'in the love of the Holy Spirit – in the power of the Holy Spirit.',
+      odgovor: '',
+    },
+    {
+      tekst:
+        'I surrender myself through the Immaculate Heart of the Virgin Mother Mary,',
+      odgovor: '',
+    },
+    { tekst: 'through Her pure hands and', odgovor: '' },
+    { tekst: 'through Her powerful and merciful intercession.', odgovor: '' },
+    { tekst: '', odgovor: '', odlomak: true },
+
+    { tekst: 'Merciful and compassionate God,', odgovor: '' },
+    { tekst: 'I believe and trust in You.', odgovor: '' },
+    { tekst: 'Now I invite You forever into my life,', odgovor: '' },
+    { tekst: 'which You have given me as the greatest gift,', odgovor: '' },
+    { tekst: 'so that I may serve You forever.', odgovor: '' },
+    { tekst: 'Jesus, I accept You as my Lord,', odgovor: '' },
+    { tekst: 'God and Savior.', odgovor: '' },
+    { tekst: '', odgovor: '', odlomak: true },
+
+    { tekst: 'Heal me and make me whole!', odgovor: '' },
+    { tekst: 'Heal my body, spirit, and soul,', odgovor: '' },
+    {
+      tekst:
+        'my mind and understanding, my psychological and physical illnesses.',
+      odgovor: '',
+    },
+    { tekst: 'Jesus, heal my conscience,', odgovor: '' },
+    { tekst: 'the wounds of my heart, my blood, and my nature.', odgovor: '' },
+    { tekst: 'Jesus, I open my innermost being to You:', odgovor: '' },
+    { tekst: 'enter into every wound within me!', odgovor: '' },
+    { tekst: 'Touch me, Jesus,', odgovor: '' },
+    { tekst: 'with Your holy right hand and', odgovor: '' },
+    { tekst: 'with Your merciful love.', odgovor: '' },
+    { tekst: 'Jesus, save me and', odgovor: '' },
+    { tekst: 'heal me because I am Yours and', odgovor: '' },
+    { tekst: 'I want to remain completely Yours.', odgovor: '' },
+    { tekst: 'Jesus, enable me', odgovor: '' },
+    { tekst: 'to know You and to serve You forever.', odgovor: '' },
+    { tekst: 'Make me faithful in serving You alone.', odgovor: '' },
+    {
+      tekst: 'I offer myself to You and consecrate myself to You.',
+      odgovor: '',
+    },
+    { tekst: 'Jesus, I ask for Your mercy:', odgovor: '' },
+    { tekst: 'grant me spiritual sight and obedience.', odgovor: '' },
+    { tekst: 'Transform and strengthen my body,', odgovor: '' },
+    { tekst: 'my spirit, soul, and heart.', odgovor: '' },
+    { tekst: 'Come, Lord Jesus, and', odgovor: '' },
+    { tekst: 'protect me with Your Precious Blood', odgovor: '' },
+    {
+      tekst: 'and fill me with the fullness of the joy of the Holy Spirit.',
+      odgovor: '',
+    },
+    { tekst: '', odgovor: '', odlomak: true },
+
+    { tekst: 'Lead me, Jesus,', odgovor: '' },
+    { tekst: 'with Your strong hand in Your truth and', odgovor: '' },
+    { tekst: 'on Your path.', odgovor: '' },
+    { tekst: 'Jesus, never leave me', odgovor: '' },
+    { tekst: 'without Your love and mercy.', odgovor: '' },
+    { tekst: 'Jesus, You are my Savior and', odgovor: '' },
+    { tekst: 'Redeemer, and therefore I surrender myself', odgovor: '' },
+    { tekst: 'completely to Your merciful will and love.', odgovor: '' },
+    { tekst: '', odgovor: '', odlomak: true },
+
+    { tekst: 'Merciful Jesus, I trust in You.', odgovor: '' },
+    { tekst: 'I offer and dedicate this prayer to You', odgovor: '' },
+    {
+      tekst: 'out of the love of my heart and in the power of the Holy Spirit.',
+      odgovor: '',
+    },
+    { tekst: 'I give You my life forever', odgovor: '' },
+    {
+      tekst:
+        '– on the altar of the Immaculate Heart of the Virgin Mother Mary,',
+      odgovor: '',
+    },
+    { tekst: '– in the safe refuge of Her Immaculate Heart.', odgovor: '' },
+    { tekst: 'Through the flame of Her maternal love,', odgovor: '' },
+    { tekst: 'through Her immaculate hands,', odgovor: '' },
+    { tekst: 'I place my surrender', odgovor: '' },
+    { tekst: 'as a bouquet of flowers into Your Heart, Jesus.', odgovor: '' },
+    { tekst: '', odgovor: '', odlomak: true },
+
+    { tekst: 'To Your merciful love,', odgovor: '' },
+    { tekst: 'in honor of Your Divine Heart,', odgovor: '' },
+    { tekst: 'for the praise and glory of the Holy Trinity,', odgovor: '' },
+    {
+      tekst: 'for the salvation of my soul in time and eternity,',
+      odgovor: '',
+    },
+    {
+      tekst: 'I surrender everything I have and everything I am.',
+      odgovor: '',
+    },
+    { tekst: 'Amen.', odgovor: '' },
+    { tekst: 'Alleluia, alleluia!', odgovor: '' },
   ],
 };

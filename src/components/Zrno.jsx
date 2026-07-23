@@ -1,10 +1,10 @@
 import React from 'react';
 import { observer } from 'mobx-react';
+import { makeStyles } from '@mui/styles';
 import { storeKrunica } from '../store/KrunicaStore';
 import ZdravoMarijaPocetak from './ZdravoMarijaPocetak';
 import ZdravoMarijaKraj from './ZdravoMarijaKraj';
 import Amen from './Amen';
-import { makeStyles } from '@mui/styles';
 import { getColor } from '../store/boje';
 
 const useStyles = makeStyles((theme) => ({

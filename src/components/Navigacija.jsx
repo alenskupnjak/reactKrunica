@@ -8,13 +8,6 @@ import papinskiGrb from '../slike/Papacy.jpg';
 import zgBiskupija from '../slike/zgBiskupija.jpg';
 
 const useStyles = makeStyles((theme) => ({
-  zaglavlje: {
-    display: 'flex',
-    justifyContent: 'space-between',
-    fontSize: '1.2rem',
-    color: '#3C6478',
-    marginBottom: '0',
-  },
   opisZrna: {
     position: 'absolute',
     bottom: '100px',
@@ -46,15 +39,14 @@ const useStyles = makeStyles((theme) => ({
       marginLeft: '20%',
       boxShadow: '0 1.5rem 1rem rgba(0, 0, 0, 0.15)',
     },
-    zaglavlje: {
-      fontSize: '2rem',
-    },
   },
 }));
 
 function Navigacija() {
   const classes = useStyles();
   const { zrno, nazad, naprijed, trenutnaKrunica } = storeKrunica;
+
+  // console.log('zrno', zrno);
 
   return (
     <div className={classes.opisZrna}>
@@ -79,9 +71,10 @@ function Navigacija() {
       }
       <div className={classes.nivo}>
         {zrno !== 61 &&
-          (zrno === 60 &&
-          (trenutnaKrunica === 'rita' ||
-            trenutnaKrunica === 'bozijeMilosrde') ? null : (
+          ((zrno === 60 &&
+            (trenutnaKrunica === 'rita' ||
+              trenutnaKrunica === 'bozijeMilosrde')) ||
+          (zrno === 59 && trenutnaKrunica === 'pobjede') ? null : (
             <div>
               <Avatar
                 src={papinskiGrb}

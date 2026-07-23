@@ -27,16 +27,31 @@ function ZrnoText() {
   const classes = useStyles();
   const { aktivnaZemlja, zrno, prijevodOtajstvatext, trenutnaKrunica } =
     storeKrunica;
-  // console.log('01trenutnaKrunica=', trenutnaKrunica, zrno);
+  // console.log('022=', trenutnaKrunica, zrno, aktivnaZemlja[`naslov${zrno}`]);
 
   if (trenutnaKrunica === 'gertruda' && zrno === 61) return null;
+  if (trenutnaKrunica === 'bozijeMilosrde' && zrno === 58) return null;
   if (trenutnaKrunica === 'bozijeMilosrde')
     return (
       <React.Fragment>
         {zrno === -1 ? (
           <div className={classes.opisMolitve}></div>
         ) : (
-          <div className={classes.popuniProstor}></div>
+          <div className={classes.popuniProstor}>
+            {aktivnaZemlja[`naslov${zrno + 3}`]}
+          </div>
+        )}
+      </React.Fragment>
+    );
+  if (trenutnaKrunica === 'pobjede')
+    return (
+      <React.Fragment>
+        {zrno === -1 ? (
+          <div className={classes.opisMolitve}></div>
+        ) : (
+          <div className={classes.popuniProstor}>
+            {aktivnaZemlja[`naslov${zrno + 2}`]}
+          </div>
         )}
       </React.Fragment>
     );

@@ -33,14 +33,14 @@ const useStyles = makeStyles((theme) => ({
 function SlavaOcu() {
   const classes = useStyles();
   const { aktivnaZemlja, zrno } = storeKrunica;
-  const class10 =
+  const classDesetica =
     zrno === 16 || zrno === 27 || zrno === 38 || zrno === 49 || zrno === 60
       ? classes.opisMolitveDeset
       : classes.opisMolitve;
 
   return (
     <React.Fragment>
-      <div className={class10}>
+      <div className={classDesetica}>
         {aktivnaZemlja.slavaOcu}
         <div>
           <Amen />
