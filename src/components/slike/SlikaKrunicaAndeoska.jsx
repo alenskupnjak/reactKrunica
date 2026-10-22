@@ -1,28 +1,27 @@
 import { observer } from 'mobx-react';
-import { storeKrunica } from '../store/KrunicaStore';
+import { storeKrunica } from '../../store/KrunicaStore';
 
-function SlikaRitaNaslovna() {
+function SlikaKrunicaAndeoska() {
   const { aktivnaZemlja, trenutnaKrunica } = storeKrunica;
   const { krunice } = aktivnaZemlja;
 
-  // console.log(krunice);
+  // console.log(krunice, trenutnaKrunica);
 
   return (
     <div className="card">
       <div className="card__side card__side--front">
-        <div className="card__picture card__picture--rita"></div>
+        <div className="card__picture card__picture--andeoska"></div>
         <h4 className="card__heading">
           <span className="card__heading-span card__heading-span--1">
             {krunice.find((k) => k.value === trenutnaKrunica)?.label}
           </span>
         </h4>
-        <div className="card__details">
+        <div className="card__details__bozansko">
           <ul>
             <li>{krunice.find((k) => k.value === trenutnaKrunica)?.pozdrav}</li>
           </ul>
         </div>
       </div>
-
       <div className="card__side card__side--back card__side--back-1 ">
         <div className="card__cta">
           <div>{krunice.find((k) => k.value === trenutnaKrunica)?.opis}</div>
@@ -36,4 +35,4 @@ function SlikaRitaNaslovna() {
   );
 }
 
-export default observer(SlikaRitaNaslovna);
+export default observer(SlikaKrunicaAndeoska);

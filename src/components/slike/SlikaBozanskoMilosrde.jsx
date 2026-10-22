@@ -1,5 +1,5 @@
 import { observer } from 'mobx-react';
-import { storeKrunica } from '../store/KrunicaStore';
+import { storeKrunica } from '../../store/KrunicaStore';
 
 function SlikaBozanskoMilosrde() {
   const { aktivnaZemlja, trenutnaKrunica } = storeKrunica;

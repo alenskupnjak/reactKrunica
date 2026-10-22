@@ -104,6 +104,13 @@
     linear-gradient(to right bottom, #000000, #331709), url(./slike/pobjede.png);
 }
 
+.card__picture--andeoska {
+  z-index: 100;
+  background-image:
+    linear-gradient(to right bottom, #000000, #331709),
+    url(./slike/andeoska.png);
+}
+
 .card__heading-span--2 {
   background-image: linear-gradient(
     to right bottom,

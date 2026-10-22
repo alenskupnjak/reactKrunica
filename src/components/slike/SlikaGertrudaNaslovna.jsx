@@ -1,12 +1,10 @@
 import { observer } from 'mobx-react';
-import { storeKrunica } from '../store/KrunicaStore';
+import { storeKrunica } from '../../store/KrunicaStore';
 
 function SlikaGertrudaNaslovna() {
   const { aktivnaZemlja, trenutnaKrunica } = storeKrunica;
   const { krunice } = aktivnaZemlja;
 
-  // console.log(krunice);
-  // console.log(aktivnaZemlja);
   // console.log(krunice);
 
   return (

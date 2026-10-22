@@ -71,9 +71,9 @@ import Zrno from './Zrno';
 import SlavaOcu from './SlavaOcu';
 import ZrnoDeset from './ZrnoDeset';
 import KrajKrunice from './KrajKrunice';
-import SlikaGospeNaslovna from './SlikaGospeNaslovna';
-import SlikaRitaNaslovna from './SlikaRitaNaslovna';
-import SlikaGertrudaNaslovna from './SlikaGertrudaNaslovna';
+import SlikaGospeNaslovna from './slike/SlikaGospeNaslovna';
+import SlikaRitaNaslovna from './slike/SlikaRitaNaslovna';
+import SlikaGertrudaNaslovna from './slike/SlikaGertrudaNaslovna';
 import ZrnoText from './ZrnoText';
 
 const useStyles = makeStyles((theme) => ({

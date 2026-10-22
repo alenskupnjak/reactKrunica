@@ -15,6 +15,7 @@ import MolitvaBlazenogOca from 'components/MolitvaBlazenogOca';
 import { storeKrunica } from './store/KrunicaStore';
 import MolitvaOsobnogPredanja from 'components/MolitvaOsobnogPredanja';
 import KrunicaPobjede from 'components/KrunicaPobjede';
+import KrunicaAndeoska from 'components/KrunicaAndeoska';
 
 const useStyles = makeStyles((theme) => ({
   container: {
@@ -54,6 +55,7 @@ function App() {
         {trenutnaKrunica === 'osobnaPredanje' && <MolitvaOsobnogPredanja />}
         {trenutnaKrunica === 'bozijeMilosrde' && <KrunicaBozanskogMilosrda />}
         {trenutnaKrunica === 'pobjede' && <KrunicaPobjede />}
+        {trenutnaKrunica === 'andeoska' && <KrunicaAndeoska />}
         {trenutnaKrunica === 'gospa' && <Krunica />}
         {trenutnaKrunica === 'rita' && <Krunica />}
         {trenutnaKrunica === 'gertruda' && <Krunica />}

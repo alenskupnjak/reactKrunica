@@ -64,7 +64,7 @@ export const hrvatski = {
       pregorkaMuka:
         'Po njegovoj pregorkoj muci, budi milosrdan nama i cijelomu svijetu.',
       krajKrunice:
-        'Sveti Bože, Sveti Jaki Bože, Sveti Besmrtni Bože, smiluj se nama i cijelome svijetu.',
+        'Sveti Bože, Sveti Jaki Bože, Sveti Besmrtni Bože, smiluj nam se i cijelome svijetu.',
       zakljucnaMolitvaKrvi:
         'O Krvi i Vodo što potekoste iz Srca Isusova kao izvor milosrđa za nas, uzdam se u tebe!',
       zakljucnaMolitvaMarijo: 'Marijo, Majko milosrđa, moli za nas!',
@@ -89,6 +89,58 @@ export const hrvatski = {
         'Ali oni ga pobijediše krvlju Jaganjčevom – i riječju svoga Svjedočanstva.',
       hvaljen: 'Hvaljen i slavljen uvijek bio Isus,',
       otkupioKrvlju: 'Koji nas je otkupio svojom Krvlju!',
+    },
+    {
+      value: 'andeoska',
+      label: 'Anđeoska krunica',
+      oceNas: 'Oče naš',
+      zdravoMarije: '3x Zdravomarija',
+      zaziv1Naslov: 'Prvi zaziv',
+      zaziv1:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora Serafina, Gospodine, učini nas dostojne plamena goruće ljubavi.',
+      uCast1Kora: '(u čast prvog anđeoskog kora)',
+      zaziv2Naslov: 'Drugi zaziv',
+      zaziv2:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora Kerubina, Gospodine, molimo te za milost da napustimo grješni put i da brzim korakom krenemo putem kršćanske savršenosti.',
+      uCast2Kora: '(u čast drugog anđeoskog kora)',
+      zaziv3Naslov: 'Treći zaziv',
+      zaziv3:
+        'Zagovorom svetog Mihaela arkanđela i svetoga kora prijestolja, Gospodine, ulij u naša srca duh prave i iskrene poniznosti.',
+      uCast3Kora: '(u čast trećeg anđeoskog kora)',
+      zaziv4Naslov: 'Četvrti zaziv',
+      zaziv4:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora gospodstva, Gospodine, daj nam milost da možemo upravljati svojim osjetilima i ispravljati neuredne strasti.',
+      uCast4Kora: '(u čast četvrtog anđeoskog kora)',
+      zaziv5Naslov: 'Peti zaziv',
+      zaziv5:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora Vlasti, Gospodine, udostoji se zaštititi naše duše od zamki i napasti đavolskih.',
+      uCast5Kora: '(u čast petog anđeoskog kora)',
+      zaziv6Naslov: 'Šesti zaziv',
+      zaziv6:
+        'Zagovorom svetog Mihaela arkanđela i divljenja vrijedna kora nebeskih sila, Gospodine, ne dopusti da padnemo u napast, nego izbavi nas od zla.',
+      uCast6Kora: '(u čast šestog anđeoskog kora)',
+      zaziv7Naslov: 'Sedmi zaziv',
+      zaziv7:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora vrhovništva, Gospodine, ispuni naše duše duhom prave i iskrene poslušnosti.',
+      uCast7Kora: '(u čast sedmog anđeoskog kora)',
+      zaziv8Naslov: 'Osmi zaziv',
+      zaziv8:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora arkanđela, Gospodine, udijeli nam dar ustrajnosti u vjeri i dobrim djelima kako bismo stekli rajsku slavu.',
+      uCast8Kora: '(u čast osmog anđeoskog kora)',
+      zaziv9Naslov: 'Deveti zaziv',
+      zaziv9:
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora svih Anđela, Gospodine, molimo te da nas čuvaju u sadašnjem životu i da nas poslije uvedu u nebesku slavu.',
+      uCast9Kora: '(u čast devetog anđeoskog kora)',
+      uCast10Kora: 'u čast svetog Mihaela',
+      uCast11Kora: 'u čast svetog Gabrijela',
+      uCast12Kora: 'u čast svetog Rafaela',
+      uCast13Kora: 'u čast anđela čuvara',
+      slavniKneze:
+        'Slavni kneže sveti Mihaele, vojskovođo nebeske vojske, čuvaru duša, pobjedniče nad pobunjenim duhovima, naš izvrsni vođo, poslije Isusa Krista, udostoj se osloboditi od svakoga zla nas koji se tebi s povjerenjem utječemo i molimo te da uz tvoju zaštitu svakoga dana vjerno služimo našemu Bogu.',
+      moliZaNas:
+        'Moli za nas, sveti Mihaele arkanđele, da dostojni postanemo obećanja Kristovih.',
+      pomolimoSe:
+        'Svemogući vječni Bože, koji si u svojoj čudesnoj dobroti i milosrđu za spasenje ljudi izabrao kneza svoje Crkve slavnog svetog Mihaela, molimo te za njegovu milosnu zaštitu kako bismo bili slobodni od svih naših duhovnih neprijatelja. U trenutku naše smrti ne prepusti nas starom neprijatelju, nego neka nas tvoj arkanđeo Mihael uvede u prisutnost tvojega božanskog veličanstva.',
     },
   ],
   daniTjedan: [
@@ -456,5 +508,138 @@ export const hrvatski = {
     { tekst: 'predajem sve što imam i što jesam.', odgovor: '' },
     { tekst: 'Amen.', odgovor: '' },
     { tekst: 'Aleluja, aleluja!', odgovor: '' },
+  ],
+  litanijeSvetogMihovila: [
+    { tekst: 'Gospodine, smiluj se!', odgovor: '' },
+    { tekst: 'Kriste, smiluj se!', odgovor: '' },
+    { tekst: 'Gospodine, smiluj se!', odgovor: '' },
+    { tekst: 'Kriste, čuj nas!', odgovor: '' },
+    { tekst: 'Kriste, usliši nas!', odgovor: '' },
+    { tekst: 'Oče nebeski, Bože,', odgovor: 'smiluj nam se!' },
+    { tekst: 'Sine, Otkupitelju svijeta, Bože,', odgovor: 'smiluj nam se!' },
+    { tekst: 'Duše Sveti, Bože,', odgovor: 'smiluj nam se!' },
+    { tekst: 'Sveto Trojstvo, jedan Bože,', odgovor: 'smiluj nam se!' },
+    { tekst: 'Sveta Marijo, Kraljice anđela', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele Arkanđele', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, kneže suda nebeskog', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, vođo i utjeho Izraelova',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, Povjereniče Presvetog Trojstva',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, čuvaru raja', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, kneže vojske nebeske', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, najsjajnija zvijezdo anđeoskog zbora',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, vjesniče božanske pravde',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, pun ljubavi za sve ljude',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, preponizni pred bogom', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, najposlušniji božanskim zapovijedima',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, nepobjedivi u borbi protiv hereze',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, pobjedniče u borbi protiv sila zla',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, pobjedniče nad Luciferom i pobunjenim anđelima',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, štovatelju utjelovljenje rijeći',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, svijetlo anđelima',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, sigurni vođo u opasnostima',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, širitelju slave', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, tješitelju obeshrabrenih',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, anđele mira', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, u našim bolestima', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, vođo lutajućih', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, potporo onih koji se nadaju',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, čuvaru crkvenog nauka',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, zaštitniče Katoličke Crkve',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, velikodušni širitelju božijeg milosrđa',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, utočište siromašnih', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, olakšanje potlačenih', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, svijetlo i nado umirućih',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, naša snago u borbama', odgovor: 'moli za nas!' },
+    {
+      tekst: 'Sveti Mihaele, naš branitelju protiv svake prljavštine',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, tješitelju duša u čistilištu',
+      odgovor: 'moli za nas!',
+    },
+    {
+      tekst: 'Sveti Mihaele, čašćen od Crkve i anđela',
+      odgovor: 'moli za nas!',
+    },
+    { tekst: 'Sveti Mihaele, odvjetniče naš', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, čuvaru naših duša', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, čuvaru djevica', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, časti svih Svetih', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti anđeli i arkanđeli', odgovor: 'branite nas' },
+    {
+      tekst: 'Jaganjče Božji, koji oduzimaš grijehe svijeta,',
+      odgovor: 'oprosti nam Gospodine!',
+    },
+    {
+      tekst: 'Jaganjče Božji, koji oduzimaš grijehe svijeta,',
+      odgovor: 'usliši nas Gospodine!',
+    },
+    {
+      tekst: 'Jaganjče Božji, koji oduzimaš grijehe svijeta,',
+      odgovor: 'smiluj nam se, Gospodine!',
+    },
+    { tekst: 'Moli za nas, sveti Mihaele Arkanđele!', odgovor: '' },
+    { tekst: 'Da dostojni postanemo obećanja Kristovih.', odgovor: '' },
+    { tekst: 'Pomolimo se:', odgovor: '' },
+    {
+      tekst:
+        'Svemogući i vječni Bože, koji si nam dao svetoga Mihaela arkanđela za Zaštitnika i branitelja, neka nas naše molitve sačuvaju od svakoga zla i vatre pakla. To te molimo po Kristu, Gospodinu našemu.',
+      odgovor: 'Amen',
+    },
   ],
 };

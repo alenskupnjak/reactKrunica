@@ -66,7 +66,7 @@ import zrno61 from 'img/61.png';
 
 import { storeKrunica } from '../store/KrunicaStore';
 import OceNas from './OceNas';
-import SlikaBozanskoMilosrde from './SlikaBozanskoMilosrde';
+import SlikaBozanskoMilosrde from './slike/SlikaBozanskoMilosrde';
 import ZdravoMarijaPocetak from './ZdravoMarijaPocetak';
 import ZdravoMarijaKraj from './ZdravoMarijaKraj';
 import ZrnoText from './ZrnoText';
