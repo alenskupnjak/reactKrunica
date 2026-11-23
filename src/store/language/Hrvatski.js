@@ -92,7 +92,7 @@ export const hrvatski = {
     },
     {
       value: 'andeoska',
-      label: 'Anđeoska krunica',
+      label: 'Krunica sv. Mihaelu arkanđelu',
       oceNas: 'Oče naš',
       zdravoMarije: '3x Zdravomarija',
       zaziv1Naslov: 'Prvi zaziv',
@@ -101,7 +101,7 @@ export const hrvatski = {
       uCast1Kora: '(u čast prvog anđeoskog kora)',
       zaziv2Naslov: 'Drugi zaziv',
       zaziv2:
-        'Zagovorom svetog Mihaela arkanđela i nebeskog kora Kerubina, Gospodine, molimo te za milost da napustimo grješni put i da brzim korakom krenemo putem kršćanske savršenosti.',
+        'Zagovorom svetog Mihaela arkanđela i nebeskog kora Kerubina, Gospodine, molimo te za milost da napustimo grješni put i da brzim korakom krenemo putem kršćanskog savršenstva.',
       uCast2Kora: '(u čast drugog anđeoskog kora)',
       zaziv3Naslov: 'Treći zaziv',
       zaziv3:
@@ -141,6 +141,34 @@ export const hrvatski = {
         'Moli za nas, sveti Mihaele arkanđele, da dostojni postanemo obećanja Kristovih.',
       pomolimoSe:
         'Svemogući vječni Bože, koji si u svojoj čudesnoj dobroti i milosrđu za spasenje ljudi izabrao kneza svoje Crkve slavnog svetog Mihaela, molimo te za njegovu milosnu zaštitu kako bismo bili slobodni od svih naših duhovnih neprijatelja. U trenutku naše smrti ne prepusti nas starom neprijatelju, nego neka nas tvoj arkanđeo Mihael uvede u prisutnost tvojega božanskog veličanstva.',
+    },
+    {
+      value: 'sarbel',
+      label: 'Krunica sv. Šarbela',
+      vjera: 'Isus.',
+      medaljica: 'Medaljica',
+      crvenoZrno: 'Crveno zrno',
+      bijeloZrno: 'Bijelo zrno',
+      crnoZrno: 'Crno zrno',
+      plavoZrno: 'Plavo zrno',
+      zavrsnaMolitvaZrno: 'Završna Molitva',
+      naPocetku:
+        'Kako bijaše na početku, tako i sada i vazda i u vijeke vjekova.',
+      oceIstine:
+        'Oče Istine, prikazujem ti tvojega ljubljenog Sina, Isusa Krista, koji ti je prinio sama sebe kao ugodnu žrtvu za spasenje svijeta. Primi tu žrtvu od Onoga koji je umro za mene. Oče, prikazujem ti predragocjenu krv Gospodina našega Isusa Krista koju je prolio na Golgoti za moje spasenje. Ona me čisti i opravdava. Molim te, primi moje prikazanje zbog Kristovih zasluga. Gospodine, grješan sam, ali je tvoje milosrđe veće. Samo je tebi poznata sva težina mojih grijeha, no tvoja je milost jača od njih. Ne gledaj naše grijehe nego zasluge i žrtvu svojega ljubljenog Sina Isusa Krista, našega Gospodina i Otkupitelja, koji je zbog mojih grijeha pretrpio čavle i koplje. Njegova je žrtva dostojna pred tobom, a ja po njoj opet živim.',
+      zavijetSiromastvo:
+        'Na čast vjernosti svetoga Šarbela zavjetu siromaštva.',
+      zavijetCistoca: 'Na čast vjernosti svetoga Šarbela zavjetu čistoće.',
+      zavijetPoslusnost:
+        'Na čast vjernosti svetoga Šarbela zavjetu poslušnosti.',
+      zavijetEuharistija:
+        'Na čast ljubavi svetoga Šarbela prema Presvetoj Euharistiji.',
+      zavijetDjeviciMariji:
+        'Na čast pobožnosti svetoga Šarbela Blaženoj Djevici Mariji.',
+      zavrsnaMolitva1:
+        'Šarbele, ti mučeniče, ti patniče života u odricanju, koga nam je Isus dao kao svijetli putokaz, utječem se tebi i molim za milost (navesti nakanu) po tvom zagovoru. Uzdam se u te.',
+      zavrsnaMolitva2: 'O, sveti Šarbele, mirisna posudo, moli za me.',
+      opis: 'Sveti Šarbel Makhlouf (međ. Charbel Makhlouf), libanonski svećenik, redovnik maronit, rođen je 8. svibnja 1828. kao Youssef Antoun (Josip Antun) Makhluf u selu Bekaa Kafra (kotar Bsharri, sjeverni Libanon). Ušao je 1851. u novicijat samostana libanonskog maronitskog reda svetog Antuna u samostanu svetog Marona u Annayi. Uzeo je ime Šarbel, po antiohijskom mučeniku iz II. stoljeća, a svečane zavjete položio 1853. Studirao je filozofiju i teologiju u samostanu svetog Ciprijana i Justine u Kfifanu (kotar Batroun), a među njegovim profesorima bio je i otac Nimatullah Kassab, koji je 2004. i sam proglašen svetim. Šarbel je zaređen za svećenika 1859. u Bkerkeu, sjedištu maronitskog patrijarhata.',
     },
   ],
   daniTjedan: [
@@ -619,7 +647,7 @@ export const hrvatski = {
     { tekst: 'Sveti Mihaele, odvjetniče naš', odgovor: 'moli za nas!' },
     { tekst: 'Sveti Mihaele, čuvaru naših duša', odgovor: 'moli za nas!' },
     { tekst: 'Sveti Mihaele, čuvaru djevica', odgovor: 'moli za nas!' },
-    { tekst: 'Sveti Mihaele, časti svih Svetih', odgovor: 'moli za nas!' },
+    { tekst: 'Sveti Mihaele, časti sviju svetih', odgovor: 'moli za nas!' },
     { tekst: 'Sveti anđeli i arkanđeli', odgovor: 'branite nas' },
     {
       tekst: 'Jaganjče Božji, koji oduzimaš grijehe svijeta,',
@@ -638,7 +666,7 @@ export const hrvatski = {
     { tekst: 'Pomolimo se:', odgovor: '' },
     {
       tekst:
-        'Svemogući i vječni Bože, koji si nam dao svetoga Mihaela arkanđela za Zaštitnika i branitelja, neka nas naše molitve sačuvaju od svakoga zla i vatre pakla. To te molimo po Kristu, Gospodinu našemu.',
+        'Svemogući i vječni Bože, koji si nam dao svetoga Mihaela arkanđela za zaštitnika i branitelja, neka nas naše molitve sačuvaju od svakoga zla i vatre pakla. To te molimo po Kristu, Gospodinu našemu.',
       odgovor: 'Amen',
     },
   ],

@@ -158,7 +158,7 @@ function KrunicaPobjede() {
   var sirina = window.innerWidth;
   var visina = window.innerHeight * 0.8;
   const zrnoKorigirano = zrno + 1;
-  // console.log('zrno=', zrno, 'korigirano=', zrnoKorigirano);
+  console.log('zrno=', zrno, 'korigirano=', zrnoKorigirano);
   return (
     <div className={classes.slikaKrunice}>
       <Container>

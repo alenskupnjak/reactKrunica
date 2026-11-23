@@ -97,6 +97,87 @@ export const english = {
       hvaljen: 'Praised and glorified forever be Jesus,',
       otkupioKrvlju: 'Who redeemed us with His Blood!',
     },
+    {
+      value: 'andeoska',
+      label: 'The Chaplet of Saint Michael',
+      oceNas: 'Our Father',
+      zdravoMarije: '3x Hail Marys',
+      zaziv1Naslov: 'First Invocation',
+      zaziv1:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of Seraphim, O Lord, make us worthy of the flame of burning love.',
+      uCast1Kora: '(in honor of the first angelic choir)',
+      zaziv2Naslov: 'Second Invocation',
+      zaziv2:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of Cherubim, O Lord, grant us the grace to abandon the path of sin and to hasten along the path of Christian perfection.',
+      uCast2Kora: '(in honor of the second angelic choir)',
+      zaziv3Naslov: 'Third Invocation',
+      zaziv3:
+        'By the intercession of Saint Michael the Archangel and the holy choir of Thrones, O Lord, pour into our hearts the spirit of true and sincere humility.',
+      uCast3Kora: '(in honor of the third angelic choir)',
+      zaziv4Naslov: 'Fourth Invocation',
+      zaziv4:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of Dominions, O Lord, grant us the grace to govern our senses and to correct our disordered passions.',
+      uCast4Kora: '(in honor of the fourth angelic choir)',
+      zaziv5Naslov: 'Fifth Invocation',
+      zaziv5:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of Powers, O Lord, deign to protect our souls from the snares and temptations of the devil.',
+      uCast5Kora: '(in honor of the fifth angelic choir)',
+      zaziv6Naslov: 'Sixth Invocation',
+      zaziv6:
+        'By the intercession of Saint Michael the Archangel and the admirable choir of heavenly Virtues, O Lord, do not allow us to fall into temptation, but deliver us from evil.',
+      uCast6Kora: '(in honor of the sixth angelic choir)',
+      zaziv7Naslov: 'Seventh Invocation',
+      zaziv7:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of Principalities, O Lord, fill our souls with the spirit of true and sincere obedience.',
+      uCast7Kora: '(in honor of the seventh angelic choir)',
+      zaziv8Naslov: 'Eighth Invocation',
+      zaziv8:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of Archangels, O Lord, grant us the gift of perseverance in faith and good works, so that we may attain the glory of Heaven.',
+      uCast8Kora: '(in honor of the eighth angelic choir)',
+      zaziv9Naslov: 'Ninth Invocation',
+      zaziv9:
+        'By the intercession of Saint Michael the Archangel and the heavenly choir of all Angels, O Lord, we ask You to protect us during this present life and, afterward, to lead us into heavenly glory.',
+      uCast9Kora: '(in honor of the ninth angelic choir)',
+      uCast10Kora: 'in honor of Saint Michael',
+      uCast11Kora: 'in honor of Saint Gabriel',
+      uCast12Kora: 'in honor of Saint Raphael',
+      uCast13Kora: 'in honor of our Guardian Angel',
+      slavniKneze:
+        'Glorious Prince, Saint Michael, commander of the heavenly host, guardian of souls, conqueror of rebellious spirits, our excellent leader, after Jesus Christ, deign to deliver us from every evil, we who turn to you with confidence, and grant that, under your protection, we may faithfully serve our God every day.',
+      moliZaNas:
+        'Pray for us, Saint Michael the Archangel, that we may be made worthy of the promises of Christ.',
+      pomolimoSe:
+        'Almighty and eternal God, who in Your wondrous goodness and mercy, for the salvation of mankind, chose the glorious Saint Michael as Prince of Your Church, we beseech You to grant us his gracious protection, so that we may be free from all our spiritual enemies. At the hour of our death, do not abandon us to the ancient enemy, but let Your Archangel Michael lead us into the presence of Your divine majesty.',
+    },
+    {
+      value: 'sarbel',
+      label: 'St. Charbel Rosary',
+      vjera: 'Jesus.',
+      medaljica: 'Medal',
+      crvenoZrno: 'Red Bead',
+      bijeloZrno: 'White Bead',
+      crnoZrno: 'Black Bead',
+      plavoZrno: 'Blue Bead',
+      zavrsnaMolitvaZrno: 'Concluding Prayer',
+      naPocetku:
+        'As it was in the beginning, is now, and ever shall be, world without end.',
+      oceIstine:
+        'Father of Truth, I offer You Your beloved Son, Jesus Christ, who offered Himself to You as a pleasing sacrifice for the salvation of the world. Accept this sacrifice from Him who died for me. Father, I offer You the most precious Blood of our Lord Jesus Christ, which He shed on Calvary for my salvation. It cleanses and justifies me. I ask You to accept my offering through the merits of Christ. Lord, I am a sinner, but Your mercy is greater. You alone know the full weight of my sins, yet Your grace is stronger than them. Do not look upon our sins, but upon the merits and sacrifice of Your beloved Son, Jesus Christ, our Lord and Redeemer, who suffered the nails and the spear because of my sins. His sacrifice is worthy before You, and through it I live again.',
+      zavijetSiromastvo:
+        'In honor of Saint Charbel’s faithfulness to the vow of poverty.',
+      zavijetCistoca:
+        'In honor of Saint Charbel’s faithfulness to the vow of chastity.',
+      zavijetPoslusnost:
+        'In honor of Saint Charbel’s faithfulness to the vow of obedience.',
+      zavijetEuharistija:
+        'In honor of Saint Charbel’s love for the Most Holy Eucharist.',
+      zavijetDjeviciMariji:
+        'In honor of Saint Charbel’s devotion to the Blessed Virgin Mary.',
+      zavrsnaMolitva1:
+        'O Charbel, martyr and ascetic who lived a life of self-denial, whom Jesus gave us as a shining guide, I turn to you and ask for the grace (state your intention) through your intercession. I place my trust in you.',
+      zavrsnaMolitva2: 'O Saint Charbel, fragrant vessel, pray for me.',
+      opis: 'Saint Charbel Makhlouf (also known as Charbel Makhlouf), a Lebanese priest and Maronite monk, was born on May 8, 1828, as Youssef Antoun (Joseph Anthony) Makhlouf in the village of Bekaa Kafra (Bsharri District, northern Lebanon). In 1851, he entered the novitiate of the Lebanese Maronite Order of Saint Anthony at the Monastery of Saint Maron in Annaya. He took the name Charbel, after a second-century Antiochian martyr, and made his solemn vows in 1853. He studied philosophy and theology at the Monastery of Saints Cyprian and Justina in Kfifan (Batroun District). Among his professors was Father Nimatullah Kassab, who was himself canonized in 2004. Charbel was ordained a priest in 1859 in Bkerke, the seat of the Maronite Patriarchate.',
+    },
   ],
   daniTjedan: [
     { value: 'pon', label: 'Mon' },
@@ -249,7 +330,6 @@ export const english = {
     },
     { tekst: 'God the Holy Spirit, have mercy on us.', odgovor: '' },
     { tekst: 'Holy Trinity, one God, have mercy on us.', odgovor: '' },
-
     {
       tekst: 'Divine Mercy, unfathomable mystery of the Most Holy Trinity,',
       odgovor: 'I trust in You!',
@@ -382,7 +462,6 @@ export const english = {
       tekst: 'Divine Mercy, inexhaustible source of miracles,',
       odgovor: 'I trust in You!',
     },
-
     {
       tekst:
         'The Lord is gracious and merciful, slow to anger and abounding in steadfast love.',
@@ -392,7 +471,6 @@ export const english = {
       tekst: 'Therefore I will sing forever of the mercies of the Lord.',
       odgovor: '',
     },
-
     {
       title: 'Let us pray:',
       tekst:
@@ -409,7 +487,6 @@ export const english = {
     { tekst: 'have done something against me.', odgovor: '' },
     { tekst: 'I renounce Satan and all his evil powers.', odgovor: '' },
     { tekst: '', odgovor: '', odlomak: true },
-
     { tekst: 'Lord Jesus Christ,', odgovor: '' },
     { tekst: 'I completely surrender myself to You.', odgovor: '' },
     { tekst: 'I completely place myself into Your hands,', odgovor: '' },
@@ -428,7 +505,6 @@ export const english = {
     { tekst: 'through Her pure hands and', odgovor: '' },
     { tekst: 'through Her powerful and merciful intercession.', odgovor: '' },
     { tekst: '', odgovor: '', odlomak: true },
-
     { tekst: 'Merciful and compassionate God,', odgovor: '' },
     { tekst: 'I believe and trust in You.', odgovor: '' },
     { tekst: 'Now I invite You forever into my life,', odgovor: '' },
@@ -437,7 +513,6 @@ export const english = {
     { tekst: 'Jesus, I accept You as my Lord,', odgovor: '' },
     { tekst: 'God and Savior.', odgovor: '' },
     { tekst: '', odgovor: '', odlomak: true },
-
     { tekst: 'Heal me and make me whole!', odgovor: '' },
     { tekst: 'Heal my body, spirit, and soul,', odgovor: '' },
     {
@@ -473,7 +548,6 @@ export const english = {
       odgovor: '',
     },
     { tekst: '', odgovor: '', odlomak: true },
-
     { tekst: 'Lead me, Jesus,', odgovor: '' },
     { tekst: 'with Your strong hand in Your truth and', odgovor: '' },
     { tekst: 'on Your path.', odgovor: '' },
@@ -483,7 +557,6 @@ export const english = {
     { tekst: 'Redeemer, and therefore I surrender myself', odgovor: '' },
     { tekst: 'completely to Your merciful will and love.', odgovor: '' },
     { tekst: '', odgovor: '', odlomak: true },
-
     { tekst: 'Merciful Jesus, I trust in You.', odgovor: '' },
     { tekst: 'I offer and dedicate this prayer to You', odgovor: '' },
     {
@@ -502,7 +575,6 @@ export const english = {
     { tekst: 'I place my surrender', odgovor: '' },
     { tekst: 'as a bouquet of flowers into Your Heart, Jesus.', odgovor: '' },
     { tekst: '', odgovor: '', odlomak: true },
-
     { tekst: 'To Your merciful love,', odgovor: '' },
     { tekst: 'in honor of Your Divine Heart,', odgovor: '' },
     { tekst: 'for the praise and glory of the Holy Trinity,', odgovor: '' },
@@ -516,5 +588,163 @@ export const english = {
     },
     { tekst: 'Amen.', odgovor: '' },
     { tekst: 'Alleluia, alleluia!', odgovor: '' },
+  ],
+  litanijeSvetogMihovila: [
+    { tekst: 'Lord, have mercy!', odgovor: '' },
+    { tekst: 'Christ, have mercy!', odgovor: '' },
+    { tekst: 'Lord, have mercy!', odgovor: '' },
+    { tekst: 'Christ, hear us!', odgovor: '' },
+    { tekst: 'Christ, graciously hear us!', odgovor: '' },
+    { tekst: 'God the Father of Heaven,', odgovor: 'have mercy on us!' },
+    {
+      tekst: 'God the Son, Redeemer of the world,',
+      odgovor: 'have mercy on us!',
+    },
+    { tekst: 'God the Holy Spirit,', odgovor: 'have mercy on us!' },
+    { tekst: 'Holy Trinity, one God,', odgovor: 'have mercy on us!' },
+    { tekst: 'Holy Mary, Queen of Angels,', odgovor: 'pray for us!' },
+    { tekst: 'Saint Michael the Archangel,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, Prince of the heavenly host,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, leader and comfort of Israel,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst:
+        'Saint Michael, entrusted with the mysteries of the Most Holy Trinity,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Saint Michael, guardian of Paradise,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, prince of the heavenly army,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, brightest star of the angelic choir,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, herald of divine justice,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, full of love for all mankind,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, most humble before God,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, most obedient to the divine commandments,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, invincible in the fight against heresy,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, victor in the battle against the powers of evil,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, conqueror of Lucifer and the rebellious angels,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, devoted to the Incarnate Word,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Saint Michael, light of the angels,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, sure guide in times of danger,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Saint Michael, spreader of glory,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, comforter of the discouraged,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Saint Michael, angel of peace,', odgovor: 'pray for us!' },
+    { tekst: 'Saint Michael, in our illnesses,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, guide of those who wander,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, support of those who hope,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, guardian of the teachings of the Church,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, protector of the Catholic Church,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, generous dispenser of divine mercy,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Saint Michael, refuge of the poor,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, relief of the oppressed,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, light and hope of the dying,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, our strength in battle,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, our defender against all impurity,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, comforter of the souls in Purgatory,',
+      odgovor: 'pray for us!',
+    },
+    {
+      tekst: 'Saint Michael, honored by the Church and the angels,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Saint Michael, our advocate,', odgovor: 'pray for us!' },
+    { tekst: 'Saint Michael, guardian of our souls,', odgovor: 'pray for us!' },
+    { tekst: 'Saint Michael, guardian of virgins,', odgovor: 'pray for us!' },
+    {
+      tekst: 'Saint Michael, glory of all the saints,',
+      odgovor: 'pray for us!',
+    },
+    { tekst: 'Holy angels and archangels,', odgovor: 'defend us!' },
+    {
+      tekst: 'Lamb of God, who takes away the sins of the world,',
+      odgovor: 'spare us, O Lord!',
+    },
+    {
+      tekst: 'Lamb of God, who takes away the sins of the world,',
+      odgovor: 'graciously hear us, O Lord!',
+    },
+    {
+      tekst: 'Lamb of God, who takes away the sins of the world,',
+      odgovor: 'have mercy on us, O Lord!',
+    },
+    { tekst: 'Pray for us, Saint Michael the Archangel!', odgovor: '' },
+    {
+      tekst: 'That we may be made worthy of the promises of Christ.',
+      odgovor: '',
+    },
+    { tekst: 'Let us pray:', odgovor: '' },
+    {
+      tekst:
+        'Almighty and eternal God, who has given us Saint Michael the Archangel as our protector and defender, may our prayers preserve us from every evil and from the fires of hell. We ask this through Christ our Lord.',
+      odgovor: 'Amen',
+    },
   ],
 };

@@ -63,7 +63,7 @@
   height: 100%;
   width: 100%;
   background-blend-mode: screen;
-  clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+  /* clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%); */
 }
 
 /* Slika djevice marije */
@@ -91,17 +91,23 @@
 }
 
 /* Slika djevice marije */
-.card__picture--bozanskoMilosrde {
+.card__picture--milosrde {
   z-index: 100;
   background-image:
     linear-gradient(to right bottom, #000000, #331709),
-    url(./slike/bozanskoMilosrde.png);
+    url(./slike/milosrde.png);
 }
 
 .card__picture--pobjede {
   z-index: 100;
   background-image:
     linear-gradient(to right bottom, #000000, #331709), url(./slike/pobjede.png);
+}
+
+.card__picture--sarbel {
+  z-index: 100;
+  background-image:
+    linear-gradient(to right bottom, #000000, #331709), url(./slike/sarbel.png);
 }
 
 .card__picture--andeoska {

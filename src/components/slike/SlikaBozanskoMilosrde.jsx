@@ -10,7 +10,7 @@ function SlikaBozanskoMilosrde() {
   return (
     <div className="card">
       <div className="card__side card__side--front">
-        <div className="card__picture card__picture--bozanskoMilosrde"></div>
+        <div className="card__picture card__picture--milosrde"></div>
         <h4 className="card__heading">
           <span className="card__heading-span card__heading-span--1">
             {krunice.find((k) => k.value === trenutnaKrunica)?.label}

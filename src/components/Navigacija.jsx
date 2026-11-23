@@ -75,7 +75,8 @@ function Navigacija() {
             (trenutnaKrunica === 'rita' ||
               trenutnaKrunica === 'bozijeMilosrde')) ||
           (zrno === 59 && trenutnaKrunica === 'pobjede') ||
-          (zrno === 16 && trenutnaKrunica === 'andeoska') ? null : (
+          (zrno === 16 && trenutnaKrunica === 'andeoska') ||
+          (zrno === 22 && trenutnaKrunica === 'sarbel') ? null : (
             <div>
               <Avatar
                 src={papinskiGrb}
