@@ -99,7 +99,7 @@ const useStyles = makeStyles((theme) => ({
     display: 'block',
     top: '-15px',
     left: '0',
-    opacity: '0.05',
+    opacity: '0.1',
   },
   opisZrnaDesetice: {
     fontSize: '1.2rem',
@@ -119,7 +119,7 @@ const useStyles = makeStyles((theme) => ({
       top: '-10px',
       left: '-50%',
       width: '300px',
-      opacity: '0.05',
+      opacity: '0.1',
     },
     slikaKrunice: {
       position: 'relative',
@@ -139,6 +139,7 @@ function Krunica() {
   const { zrno, trenutnaKrunica } = storeKrunica;
   var sirina = window.innerWidth;
   var visina = window.innerHeight * 0.8;
+  // console.log('Zrno=', zrno);
 
   return (
     <div className={classes.slikaKrunice}>

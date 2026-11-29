@@ -96,7 +96,7 @@ const useStyles = makeStyles((theme) => ({
     display: 'block',
     top: '-15px',
     left: '0',
-    opacity: '0.05',
+    opacity: '0.1',
   },
   slomiLiniju: {
     whiteSpace: 'pre-line',
@@ -131,7 +131,7 @@ const useStyles = makeStyles((theme) => ({
       top: '-10px',
       left: '-50%',
       width: '300px',
-      opacity: '0.05',
+      opacity: '0.1',
     },
     slikaKrunice: {
       position: 'relative',

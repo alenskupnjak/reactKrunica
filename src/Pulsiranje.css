@@ -5,18 +5,6 @@
   left: -5px;
   height: 20px;
   width: 20px;
-  -webkit-transition-property: -webkit-transform;
-  -webkit-transition-duration: 1s;
-  -moz-transition-property: -moz-transform;
-  -moz-transition-duration: 1s;
-  -webkit-animation-name: pulsiranjeDesno;
-  -webkit-animation-duration: 2s;
-  -webkit-animation-iteration-count: infinite;
-  -webkit-animation-timing-function: linear;
-  -moz-animation-name: pulsiranjeDesno;
-  -moz-animation-duration: 2s;
-  -moz-animation-iteration-count: infinite;
-  -moz-animation-timing-function: linear;
   transition-property: -moz-transform;
   transition-duration: 1s;
   animation-name: pulsiranjeDesno;
@@ -26,30 +14,14 @@
   animation-timing-function: linear;
 }
 
-@-webkit-keyframes pulsiranjeDesno {
-  from {
-    -webkit-transform: scale(1);
-  }
-  to {
-    -webkit-transform: scale(1.2);
-  }
-}
-@-moz-keyframes pulsiranjeDesno {
-  from {
-    -moz-transform: scale(1);
-  }
-  to {
-    -moz-transform: scale(1.2);
-  }
-}
 @keyframes pulsiranjeDesno {
   from {
-    transform: translateX(0%) scale(0.5);
+    transform: translateX(0%) scale(0.6);
     opacity: 0;
   }
   to {
     transform: translateX(0%) scale(1.2);
-    opacity: 0.3;
+    opacity: 0.4;
   }
 }
 
@@ -95,10 +67,11 @@
 /* Strelica desno */
 .strelica-desno {
   position: absolute;
+  font-size: 30px;
   top: -7px;
   right: 10px;
   border-radius: 50%;
-  color: black;
+  color: blue;
   -webkit-transition-property: -webkit-transform;
   -webkit-transition-duration: 2s;
   -moz-transition-property: -moz-transform;
@@ -122,7 +95,7 @@
 
 @keyframes strelica-desno {
   from {
-    transform: translateX(0%) scale(2);
+    transform: translateX(0%) scale(4);
     opacity: 1;
   }
   to {
@@ -138,7 +111,7 @@
   left: 10px;
   border-radius: 50%;
   rotate: 180deg;
-  color: black;
+  color: blue;
   -webkit-transition-property: -webkit-transform;
   -webkit-transition-duration: 1s;
   -moz-transition-property: -moz-transform;
@@ -162,7 +135,7 @@
 
 @keyframes strelica-lijevo {
   from {
-    transform: translateX(0%) scale(2);
+    transform: translateX(0%) scale(4);
     opacity: 1;
   }
   to {

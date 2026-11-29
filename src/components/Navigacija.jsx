@@ -46,7 +46,7 @@ function Navigacija() {
   const classes = useStyles();
   const { zrno, nazad, naprijed, trenutnaKrunica } = storeKrunica;
 
-  // console.log('zrno', zrno);
+  // console.log('zrno', zrno, trenutnaKrunica);
 
   return (
     <div className={classes.opisZrna}>
@@ -70,25 +70,27 @@ function Navigacija() {
         </div>
       }
       <div className={classes.nivo}>
-        {zrno !== 61 &&
-          ((zrno === 60 &&
-            (trenutnaKrunica === 'rita' ||
-              trenutnaKrunica === 'bozijeMilosrde')) ||
-          (zrno === 59 && trenutnaKrunica === 'pobjede') ||
-          (zrno === 16 && trenutnaKrunica === 'andeoska') ||
-          (zrno === 22 && trenutnaKrunica === 'sarbel') ? null : (
-            <div>
-              <Avatar
-                src={papinskiGrb}
-                style={{ borderRadius: 20, color: 'transparent' }}
-                onClick={() => {
-                  naprijed();
-                }}
-                className={'pulsiranjeDesno'}
-              />
-            </div>
-          ))}
-        {(zrno === -1 || zrno === 0) && (
+        {(zrno === 60 &&
+          (trenutnaKrunica === 'rita' ||
+            trenutnaKrunica === 'bozijeMilosrde')) ||
+        (zrno === 59 && trenutnaKrunica === 'pobjede') ||
+        (zrno === 61 && trenutnaKrunica === 'gospa') ||
+        (zrno === 60 && trenutnaKrunica === 'gertruda') ||
+        (zrno === 61 && trenutnaKrunica === 'duseUCistilistu') ||
+        (zrno === 16 && trenutnaKrunica === 'andeoska') ||
+        (zrno === 22 && trenutnaKrunica === 'sarbel') ? null : (
+          <div>
+            <Avatar
+              src={papinskiGrb}
+              style={{ borderRadius: 20, color: 'transparent' }}
+              onClick={() => {
+                naprijed();
+              }}
+              className={'pulsiranjeDesno'}
+            />
+          </div>
+        )}
+        {(zrno === -1 || zrno === 0 || zrno === 1 || zrno === 2) && (
           <ArrowRightAltIcon
             onClick={() => {
               naprijed();

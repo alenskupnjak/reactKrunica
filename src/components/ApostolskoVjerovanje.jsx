@@ -53,12 +53,13 @@ function ApostolskoVjerovanje() {
           <strong>{uImeOcaSina}</strong>
           <Amen />
         </div>
-        {trenutnaKrunica !== 'gertruda' && (
-          <div style={{ marginTop: 10 }}>
-            O, <strong>{isuse} </strong>
-            {apostolskoUvod}
-          </div>
-        )}
+        {trenutnaKrunica !== 'gertruda' &&
+          trenutnaKrunica !== 'duseUCistilistu' && (
+            <div style={{ marginTop: 10 }}>
+              O, <strong>{isuse} </strong>
+              {apostolskoUvod}
+            </div>
+          )}
         {trenutnaKrunica === 'rita' && (
           <div style={{ marginTop: 3, marginBottom: 3 }}>
             {
