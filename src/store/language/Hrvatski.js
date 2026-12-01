@@ -178,7 +178,7 @@ export const hrvatski = {
       crvenoZrno: 'Crveno zrno',
       zlatnoZrno: 'Zlatno zrno',
       bijeloZrno: 'Bijelo zrno',
-      ruzicastoZrno: 'Ružičto zrno',
+      ruzicastoZrno: 'Ružičasto zrno',
       crnoZrno: 'Crno zrno',
       plavoZrno: 'Plavo zrno',
       svijetloPlavoZrno: 'Svijetlo plavo zrno',
@@ -198,7 +198,7 @@ export const hrvatski = {
       krepost10: '10. krepost Jakost',
       krepost11: '11. krepost Umjerenost',
       krepost12: '12. krepost Čistoća',
-      krepost13: '13. krepost Strah Pravednost',
+      krepost13: '13. krepost Pravednost',
       medaljicaText:
         'Majko Božanskog Milosrđa, snagom svoga Bezgrešnog Srca, posreduj za svete duše zatočene u čistilištu, na slavu Božju i za spas svih duša.',
       crvenoZrnoText:

@@ -76,7 +76,7 @@ function Navigacija() {
         (zrno === 59 && trenutnaKrunica === 'pobjede') ||
         (zrno === 61 && trenutnaKrunica === 'gospa') ||
         (zrno === 60 && trenutnaKrunica === 'gertruda') ||
-        (zrno === 61 && trenutnaKrunica === 'duseUCistilistu') ||
+        (zrno === 57 && trenutnaKrunica === 'duseUCistilistu') ||
         (zrno === 16 && trenutnaKrunica === 'andeoska') ||
         (zrno === 22 && trenutnaKrunica === 'sarbel') ? null : (
           <div>

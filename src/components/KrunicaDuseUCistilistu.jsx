@@ -9,17 +9,9 @@ import ZdravoMarijaPocetak from './ZdravoMarijaPocetak';
 import ZdravoMarijaKraj from './ZdravoMarijaKraj';
 import Amen from './Amen';
 import ApostolskoVjerovanje from './ApostolskoVjerovanje';
-import { getColor } from '../store/boje';
 import SlavaOcu from './SlavaOcu';
 
 const useStyles = makeStyles((theme) => ({
-  gospa: {
-    color: getColor(2),
-    animation: `$pomakDesno 1000ms ${theme.transitions.easing.easeInOut}`,
-    '&:hover': {
-      color: 'green',
-    },
-  },
   opisZrnaKrunica: {
     color: 'black',
     fontStyle: 'italic',
@@ -73,6 +65,7 @@ const useStyles = makeStyles((theme) => ({
     justifyContent: 'center',
     marginBottom: '1rem',
     textAlign: 'center',
+    animation: `$pomakDesno 1000ms ${theme.transitions.easing.easeInOut}`,
   },
   bijeloZrno: {
     color: 'lightgrey',
@@ -200,9 +193,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -245,9 +236,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -289,9 +278,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -333,9 +320,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -377,9 +362,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -421,9 +404,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -465,9 +446,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -509,9 +488,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -553,9 +530,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -597,9 +572,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -641,9 +614,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -685,9 +656,7 @@ function KrunicaDuseUCistilistu() {
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -725,13 +694,11 @@ function KrunicaDuseUCistilistu() {
               {krunice.find((k) => k.value === trenutnaKrunica)?.plavoZrno}
             </div>
             <div className={classes.opis}></div>
-            {krunice.find((k) => k.value === trenutnaKrunica)?.krepost12}
+            {krunice.find((k) => k.value === trenutnaKrunica)?.krepost13}
             <div className={classes.opis}></div>
             <div></div>
             <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
+            {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
             <ZdravoMarijaKraj />
             <Amen />
           </div>
@@ -755,50 +722,6 @@ function KrunicaDuseUCistilistu() {
           </div>
         )}
         {zrno === 57 && (
-          <div className={classes.opis}>
-            <div className={classes.crvenoZrno}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrno}
-            </div>
-            {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrnoText}
-            <Amen />
-          </div>
-        )}
-        {zrno === 58 && (
-          <div className={classes.opis}>
-            <div className={classes.plavoZrno}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.plavoZrno}
-            </div>
-            <div className={classes.opis}></div>
-            {krunice.find((k) => k.value === trenutnaKrunica)?.krepost13}
-            <div className={classes.opis}></div>
-            <div></div>
-            <ZdravoMarijaPocetak />
-            <div className={classes.gospa}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.vjera}
-            </div>
-            <ZdravoMarijaKraj />
-            <Amen />
-          </div>
-        )}
-        {zrno === 59 && (
-          <div className={classes.opis}>
-            <div className={classes.crvenoZrno}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrno}
-            </div>
-            {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrnoText}
-            <Amen />
-          </div>
-        )}
-        {zrno === 60 && (
-          <div className={classes.opis}>
-            <div className={classes.crvenoZrno}>
-              {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrno}
-            </div>
-            {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrnoText}
-            <Amen />
-          </div>
-        )}
-        {zrno === 61 && (
           <div className={classes.opis}>
             <div className={classes.crvenoZrno}>
               {krunice.find((k) => k.value === trenutnaKrunica)?.crvenoZrno}
